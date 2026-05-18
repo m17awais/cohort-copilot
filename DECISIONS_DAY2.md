@@ -53,7 +53,7 @@
 
 | # | Phase | Error | Manual step |
 |---|-------|-------|-------------|
-| B1 | P2 | `gh auth status` returns "You are not logged into any GitHub hosts" — `gh auth login` was not completed (no hosts.yml in %LOCALAPPDATA%\GitHub CLI\). gh.exe is at `C:\Program Files\GitHub CLI\gh.exe`. | Run `& "C:\Program Files\GitHub CLI\gh.exe" auth login` in a terminal window, complete the browser OAuth, then run `& "C:\Program Files\GitHub CLI\gh.exe" repo create cohort-copilot --public --push --source "C:\Claude Projects\Cohort Copilot"` |
+| B1 | P2 | `gh auth status` returns "You are not logged into any GitHub hosts" — `gh auth login` was not completed despite user saying they'd do it. git remote `https://github.com/m17awais/cohort-copilot.git` was added but repo doesn't exist yet. | Run these two commands from any terminal: `& "C:\Program Files\GitHub CLI\gh.exe" auth login` (browser OAuth), then `& "C:\Program Files\GitHub CLI\gh.exe" repo create cohort-copilot --public --push --source "C:\Claude Projects\Cohort Copilot" --description "AI validation pipeline: idea JSON -> ICP personas + landing page + interview script + kill criteria"` |
 
 ---
 
@@ -64,3 +64,5 @@
 | 1 | output/keegan-power/landing/src/App.tsx | Footer had `YOUR_GITHUB_USERNAME` placeholder | Updated to `m17awais/cohort-copilot`, rebuilt, redeployed |
 | 2 | output/priya-nair/landing/src/App.tsx | Same `YOUR_GITHUB_USERNAME` placeholder | Same fix applied, rebuilt, redeployed |
 | 3 | output/keegan-power/landing/ | No vercel.json — would prompt interactively on Vercel deploy | Created vercel.json with buildCommand, outputDirectory, framework |
+| 4 | OUTREACH_PACKAGE.md | Follow-up for Ed Martin referenced `awais-portfolio.vercel.app` (wrong — name collision gave `-eta` suffix) | Fixed to `awais-portfolio-eta.vercel.app` |
+| 5 | demo/index.html → AquaPulse | Footer URL used `YOUR_GITHUB_USERNAME` placeholder in deployed version | Fixed to `m17awais/cohort-copilot`, rebuilt, redeployed (Day 2 session fix) |

@@ -60,7 +60,7 @@ m17awais@gmail.com
 
 ### 5-day follow-up (under 100 words)
 
-> Hi Ed — following up on my last note. I shipped a portfolio page this week with all three projects: https://awais-portfolio.vercel.app
+> Hi Ed — following up on my last note. I shipped a portfolio page this week with all three projects: https://awais-portfolio-eta.vercel.app
 >
 > If cohort-copilot isn't the right fit for Genesis right now, I'm genuinely interested in the AI Garage in any capacity. Happy to do a live demo on one of your real Evolve ideas if that's useful.
 >
