@@ -38,14 +38,14 @@
 
 | Phase | Status | Notes |
 |-------|--------|-------|
-| P1 — Deploy landing pages | PENDING | |
-| P2 — GitHub + README | PARTIAL | README updated, LICENSE added, committed. GitHub push BLOCKED (gh not authenticated — see B1) |
-| P3 — Demo HTML | PENDING | |
-| P4 — Genesis research | PENDING | |
-| P5 — Outreach package | PENDING | |
-| P6 — Week One plan | PENDING | |
-| P7 — Portfolio page | PENDING | |
-| P8 — Stretch polish | PENDING | |
+| P1 — Deploy landing pages | COMPLETE | ShelfSense: cohort-copilot-demo-pharmacy.vercel.app · AquaPulse: cohort-copilot-demo-aquapulse.vercel.app |
+| P2 — GitHub + README | PARTIAL | README updated, LICENSE added, committed locally. GitHub push BLOCKED — see B1 |
+| P3 — Demo HTML | COMPLETE | cohort-copilot-demo-walkthrough.vercel.app — 6-slide interactive walkthrough, deployed |
+| P4 — Genesis research | COMPLETE | GENESIS_RESEARCH.md — Ed Martin CEO, AI Garage, Evolve program, portfolio companies, ocean tech |
+| P5 — Outreach package | COMPLETE | OUTREACH_PACKAGE.md — 3 contacts ranked, LinkedIn + email + follow-up + send sequence |
+| P6 — Week One plan | COMPLETE | WEEK_ONE.md — day-by-day operational plan with measurable deliverables and v1.1 spec |
+| P7 — Portfolio page | COMPLETE | awais-portfolio-eta.vercel.app (name collision on Vercel — aliased as -eta) |
+| P8 — Stretch polish | COMPLETE | init CLI command added to src/index.ts; GitHub links fixed in both landing footers; both redeployed |
 
 ---
 
@@ -59,4 +59,8 @@
 
 ## Bugs found and fixed
 
-*(populated as discovered)*
+| # | File | Bug | Fix |
+|---|------|-----|-----|
+| 1 | output/keegan-power/landing/src/App.tsx | Footer had `YOUR_GITHUB_USERNAME` placeholder | Updated to `m17awais/cohort-copilot`, rebuilt, redeployed |
+| 2 | output/priya-nair/landing/src/App.tsx | Same `YOUR_GITHUB_USERNAME` placeholder | Same fix applied, rebuilt, redeployed |
+| 3 | output/keegan-power/landing/ | No vercel.json — would prompt interactively on Vercel deploy | Created vercel.json with buildCommand, outputDirectory, framework |
