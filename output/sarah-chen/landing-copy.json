@@ -1,0 +1,42 @@
+{
+  "heroHeadline": "Ship reviews in hours, not days.",
+  "heroSubheadline": "The first AI code reviewer that reads your ADRs and post-mortems — so your team sees the 3 concerns that actually matter, not 200 lint warnings they'll ignore.",
+  "heroCtaText": "Install on GitHub",
+  "valueProps": [
+    {
+      "headline": "Knows your architecture decisions",
+      "body": "We ingest your ADRs, design docs, and past incident post-mortems to flag PRs that contradict choices your team already made. No more re-debating patterns in review comments.",
+      "icon": "🧠"
+    },
+    {
+      "headline": "Top 3 concerns, ranked",
+      "body": "Reviewers get a prioritized shortlist of what actually matters — logic risks, architectural drift, and regression-prone areas. Rubber-stamping and warning fatigue both disappear.",
+      "icon": "🎯"
+    },
+    {
+      "headline": "Built for AI-generated PRs",
+      "body": "Copilot and Cursor PRs ship with 1.7x more issues — and our reviewer catches the subtle logic and context failures that linters miss. Merge AI code with confidence, not crossed fingers.",
+      "icon": "🤖"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How is this different from CodeRabbit or SonarQube?",
+      "answer": "Linters and generic AI reviewers don't know your codebase's history. We read your ADRs, post-mortems, and merge history to flag context-specific issues — not generic style nits. Most teams replace one of their existing tools with us within 30 days."
+    },
+    {
+      "question": "What does it cost?",
+      "answer": "$24/developer/month, billed annually or monthly. Same price point as CodeRabbit Pro, and teams typically see PR cycle time drop 40-60% within the first sprint."
+    },
+    {
+      "question": "How long does setup take?",
+      "answer": "About 15 minutes. Install the GitHub app, point us at your Notion or Confluence ADRs, and we start posting prioritized reviews on the next PR. No CI changes required."
+    },
+    {
+      "question": "What about data security?",
+      "answer": "SOC 2 Type II, your code is never used to train shared models, and we offer self-hosted deployment for teams that need it. Your ADRs and source stay in your tenant."
+    }
+  ],
+  "finalCtaHeadline": "Unblock your PR queue this week.",
+  "finalCtaSubtext": "Install in 15 minutes and see your team's first prioritized review on the next pull request — no credit card required for the 14-day trial."
+}

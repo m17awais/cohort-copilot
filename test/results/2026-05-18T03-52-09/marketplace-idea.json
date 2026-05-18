@@ -1,0 +1,208 @@
+{
+  "input": {
+    "ideaParagraph": "We're building a two-sided marketplace that connects independent fractional CFOs with seed-stage startups that can't yet afford a full-time CFO. Fractional CFOs set their own rates and availability, and founders get matched based on their industry, stage, and specific financial challenge — whether that's fundraising prep, unit economics modeling, or cash-flow crisis management. We take a 15% platform fee on the first six months of each engagement.",
+    "founderName": "Marcus Rivera",
+    "targetMarket": "Seed and pre-Series A founders (< $3M raised) and experienced CFOs looking for flexible portfolio work"
+  },
+  "runId": "2026-05-18T03-55-39",
+  "errors": {},
+  "personas": {
+    "researchSummary": "The fractional CFO market is growing 12.4% annually toward $6.4B by 2028, with platforms projected to handle 50% of matches and seed-stage demand clustering at $3K-6K/month. The clearest wedge is the underserved <$3M-raised segment that's too small for Burkland/Kruze pricing and too event-driven (fundraise prep, cash crisis) for AI-only tools, with buying typically triggered by discrete events like Series A prep or board pressure.",
+    "personas": [
+      {
+        "rank": 1,
+        "role": "First-time technical founder/CEO preparing for Series A",
+        "companySize": "5-15 employees, pre-Series A, $1-3M raised",
+        "painPoint": "I have 4-6 months to get investor-ready financials, a defensible model, and clean cap table — I don't know what good looks like and my Sheets model won't survive a partner meeting",
+        "currentWorkaround": "Google Sheets model from a YC/accelerator template, ad hoc advice from angels and accelerator office hours, Pilot or Kruze for bookkeeping, asking lead investor's platform team for free modeling help",
+        "willingnessToPay": "$3,000-$6,000/month for 3-6 months of fundraise prep, willing to 2-3x normal CFO spend in run-up to raise; benchmarks against $400K+ fully-loaded full-time CFO they can't afford",
+        "scoringRationale": "Highest-intent buyer with a discrete event-driven trigger, clear ROI tied to a funding round, and urgency that compresses sales cycle to under two weeks — exactly the buyer the marketplace can serve faster than firms"
+      },
+      {
+        "rank": 2,
+        "role": "Non-finance solo founder in cash crisis",
+        "companySize": "3-10 employees, seed-stage, <$3M raised, <12 months runway",
+        "painPoint": "Burn is outpacing plan, I don't know my real runway, and the board wants a recovery plan by next month — I need someone senior in the seat this week, not in a month",
+        "currentWorkaround": "Frantic spreadsheet rebuilds, Mercury/Brex dashboards for cash visibility, LinkedIn and Slack group posts asking for a freelance CFO referral, leaning on bookkeeper for analysis they can't provide",
+        "willingnessToPay": "$5,000-$8,000/month for 2-3 months of crisis engagement, will pay premium for speed-to-match; comparable to emergency consulting spend, lower price sensitivity due to existential stakes",
+        "scoringRationale": "Extreme urgency and willingness to pay, but smaller TAM than fundraise-prep cohort and harder to reach pre-crisis — ranks #2 due to high conversion but unpredictable volume"
+      },
+      {
+        "rank": 3,
+        "role": "COO/Head of Operations acting as de facto finance lead",
+        "companySize": "10-25 employees, seed to pre-Series A, $1.5-3M raised",
+        "painPoint": "I'm running ops, HR, and finance — I can build the unit economics dashboard but I need a real CFO to pressure-test assumptions, build board materials, and own investor relations",
+        "currentWorkaround": "Self-built dashboards in Sheets/Notion, Forecastr or Pry for modeling, monthly bookkeeper close, asking VC platform teams to review their numbers before board meetings",
+        "willingnessToPay": "$2,500-$5,000/month for 10-15 hours of strategic support, already spending $1,500-$3,000/month on finance stack tooling so has a clear budget envelope",
+        "scoringRationale": "High-quality recurring buyer with budget authority and clear ongoing need, but less urgent than fundraise/crisis personas so longer sales cycle"
+      },
+      {
+        "rank": 4,
+        "role": "Series A-bound founder professionalizing the back office",
+        "companySize": "15-30 employees, just closed seed extension or approaching Series A, $2-3M raised",
+        "painPoint": "Professional investors expect professional reporting and I'm still running the back office like a pre-seed company — I need GAAP-compliant reporting, real board decks, and cap table hygiene before diligence starts",
+        "currentWorkaround": "Bookkeeper-only coverage (Pilot/Kruze basic), Carta for cap table, ad hoc help from accelerator finance mentors, copy-pasting board templates from other founders",
+        "willingnessToPay": "$4,000-$7,000/month for ongoing CFO retainer, viewing it as investor optics and risk-reduction spend; benchmarks against $8,999/month Kruze Established tier which is out of reach",
+        "scoringRationale": "Strong recurring revenue potential and clear willingness to pay, but overlaps significantly with persona #1 and many will already have committed to a firm by this point"
+      },
+      {
+        "rank": 5,
+        "role": "Seed VC or accelerator platform/portfolio operations lead",
+        "companySize": "Fund or accelerator with 20-100 portfolio companies",
+        "painPoint": "I can't personally do financial hygiene work for every portco and our in-house platform team is stretched — I need a trusted bench of vetted CFOs to refer when a founder is struggling with metrics or fundraise prep",
+        "currentWorkaround": "Personal Rolodex of 3-5 fractional CFOs they refer repeatedly, internal platform team doing modeling help for free, Slack channels among platform leads sharing recommendations",
+        "willingnessToPay": "Doesn't pay directly — but drives 20-40% of high-quality demand via warm referrals; will adopt a marketplace for free if it reduces their workload and improves portco outcomes",
+        "scoringRationale": "Critical demand-channel persona rather than direct buyer, ranks last as a paying customer but disproportionately valuable for distribution and supply-side credibility"
+      }
+    ],
+    "topPersona": {
+      "rank": 1,
+      "role": "First-time technical founder/CEO preparing for Series A",
+      "companySize": "5-15 employees, pre-Series A, $1-3M raised",
+      "painPoint": "I have 4-6 months to get investor-ready financials, a defensible model, and clean cap table — I don't know what good looks like and my Sheets model won't survive a partner meeting",
+      "currentWorkaround": "Google Sheets model from a YC/accelerator template, ad hoc advice from angels and accelerator office hours, Pilot or Kruze for bookkeeping, asking lead investor's platform team for free modeling help",
+      "willingnessToPay": "$3,000-$6,000/month for 3-6 months of fundraise prep, willing to 2-3x normal CFO spend in run-up to raise; benchmarks against $400K+ fully-loaded full-time CFO they can't afford",
+      "scoringRationale": "Highest-intent buyer with a discrete event-driven trigger, clear ROI tied to a funding round, and urgency that compresses sales cycle to under two weeks — exactly the buyer the marketplace can serve faster than firms"
+    }
+  },
+  "landingCopy": {
+    "heroHeadline": "Series A-Ready Financials. Without The $400K CFO.",
+    "heroSubheadline": "Get matched with a fractional CFO who's taken startups through Series A — so your model, metrics, and cap table survive partner meetings. No more YC template duct tape.",
+    "heroCtaText": "Get Matched In 48 Hours",
+    "valueProps": [
+      {
+        "headline": "Matched To Your Raise, Not A Roster",
+        "body": "Tell us your stage, industry, and what's broken — whether it's unit economics, fundraise prep, or cap table cleanup. We match you with a CFO who's done your exact raise before, not whoever's available.",
+        "icon": "🎯"
+      },
+      {
+        "headline": "A Model That Survives Term Sheets",
+        "body": "Your fractional CFO rebuilds your spreadsheet into a defensible, investor-grade model with the metrics partners actually pressure-test. Walk into your Series A knowing exactly what good looks like.",
+        "icon": "📊"
+      },
+      {
+        "headline": "$3-6K/Month, Not $400K/Year",
+        "body": "Pay for the firepower you need for the 4-6 months that matter, then scale down. No recruiter fees, no equity grants, no full-time hire you can't afford yet.",
+        "icon": "💸"
+      }
+    ],
+    "faq": [
+      {
+        "question": "How is this different from my accelerator's office hours or my investor's platform team?",
+        "answer": "Office hours give you 30 minutes of generic advice. Your investor's platform team has 80 other portfolio companies and isn't building your model with you. Our fractional CFOs work hands-on inside your business for 10-40 hours a month — owning the model, the metrics, and the data room until you close."
+      },
+      {
+        "question": "What kind of CFOs are on the platform?",
+        "answer": "Operators who've been CFO or VP Finance at venture-backed startups and taken companies through seed-to-Series-B raises. Every CFO is vetted for startup fundraise experience — no Big 4 auditors trying to moonlight."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "CFOs set their own rates, typically $3,000-$6,000/month for fundraise prep engagements over 3-6 months. We take a 15% platform fee built into that rate for the first six months — no separate invoices, no surprise costs."
+      },
+      {
+        "question": "How fast can I start?",
+        "answer": "Most founders get 2-3 matched CFO intros within 48 hours of submitting their brief. You interview them, pick your fit, and can have a signed engagement and kickoff within a week."
+      }
+    ],
+    "finalCtaHeadline": "Your Series A Won't Wait. Neither Should Your CFO.",
+    "finalCtaSubtext": "Submit a 5-minute brief and we'll send you 2-3 matched fractional CFOs within 48 hours — no commitment, no fee until you hire."
+  },
+  "interviewScript": {
+    "targetPersona": "First-time technical founder/CEO at a seed-stage startup (5-15 employees, $1-3M raised) who is 4-6 months out from raising a Series A and needs investor-ready financials.",
+    "intro": "Thanks for taking the time to chat. I'm researching how technical founders navigate the financial side of preparing for a Series A — I'm not selling anything, just trying to learn from your actual experience. I'd love to hear concrete stories about what you've done so far, what's worked, and what hasn't. Feel free to be blunt and skip anything that doesn't apply.",
+    "questions": [
+      {
+        "rank": 1,
+        "question": "Walk me through the last time you paid for financial help — who did you hire, what did it cost, and what did you actually get out of it?",
+        "rationale": "Past spending is the strongest WTP signal. Reveals whether they've already opened their wallet for financial expertise, at what price point, and whether they felt it was worth it. A founder who's paid $5K to a consultant tells you far more than one who says they 'would pay.'",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 2,
+        "question": "What's your current monthly spend across bookkeeping, accounting, tax, and any finance advisory — and how has that changed in the last 6 months?",
+        "rationale": "Establishes their actual finance stack budget and trajectory. If spend is ramping as the raise approaches, that's a strong WTP signal aligned with the 2-3x pre-raise spend hypothesis. Also surfaces existing vendor relationships (Pilot, Kruze, etc.).",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 3,
+        "question": "When you last had a finance problem you couldn't solve yourself, what did you do in the next 48 hours — and did any of that involve money changing hands?",
+        "rationale": "Tests urgency and whether pain converts to spending behavior. Distinguishes founders who actually pay to resolve finance pain from those who muddle through with free advice. Time-to-action plus money signals real WTP.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 4,
+        "question": "Tell me about the last time you opened your financial model — what were you trying to do, and what happened?",
+        "rationale": "Surfaces concrete pain in the existing Sheets workflow. Listen for friction, second-guessing, scenario paralysis, or fear of showing it to others. Recent specific stories beat generalizations.",
+        "signalType": "pain"
+      },
+      {
+        "rank": 5,
+        "question": "Has an investor, board member, or advisor ever pushed back on your numbers or model? What happened next?",
+        "rationale": "Reveals whether the 'won't survive a partner meeting' fear is grounded in actual experience. The follow-up action (rebuilt it themselves, hired help, ignored it) shows their default response pattern under pressure.",
+        "signalType": "behavior"
+      },
+      {
+        "rank": 6,
+        "question": "Who do you currently turn to when you have a question about unit economics, cap table, or fundraise modeling — and how did you find them?",
+        "rationale": "Maps the alternatives landscape: angels, accelerator office hours, lead investor platform teams, Twitter, ChatGPT. Reveals discovery channels and which sources they trust enough to act on.",
+        "signalType": "alternatives"
+      },
+      {
+        "rank": 7,
+        "question": "How are you thinking about your timeline to Series A, and what specifically on the finance side keeps you up at night about it?",
+        "rationale": "Anchors the conversation in their actual raise timeline (the 4-6 month window) and surfaces which sub-pain — fundraise prep, unit economics, cap table, cash runway — is most acute for them personally.",
+        "signalType": "context"
+      },
+      {
+        "rank": 8,
+        "question": "If you've talked to fractional CFOs or finance consultants before, how did that go? What made you hire or not hire them?",
+        "rationale": "Direct exploration of the substitute. Reveals objections (price, trust, fit, finding the right person), past evaluation criteria, and whether they've already tried and bounced off this category.",
+        "signalType": "alternatives"
+      },
+      {
+        "rank": 9,
+        "question": "What does 'investor-ready financials' mean to you right now — and how confident are you that you know what good looks like?",
+        "rationale": "Tests the 'I don't know what good looks like' hypothesis directly. Low confidence + high stakes = high pain. Their definition also reveals sophistication level and what gaps they perceive.",
+        "signalType": "pain"
+      },
+      {
+        "rank": 10,
+        "question": "How did you decide what to spend on Pilot/Kruze or your current bookkeeper, and how did that decision get made?",
+        "rationale": "Reveals decision-making process for finance vendors: who has buying authority, what triggered the purchase, what criteria mattered. Useful for understanding sales motion and price anchoring.",
+        "signalType": "behavior"
+      }
+    ],
+    "closingPrompt": "This has been incredibly helpful. Two quick asks: first, are there 2-3 other founders at a similar stage you think I should talk to? And second, can I follow up in a few weeks to hear how the fundraise prep is going?"
+  },
+  "killCriteria": {
+    "reviewDate": "45 days after landing page launch, with weekly check-ins on interview WTP data starting Day 14",
+    "signals": [
+      {
+        "metric": "Landing page waitlist conversion rate (founder side)",
+        "measurement": "Unique visitors who submit the founder waitlist form (email + company stage + fundraise timeline) divided by unique visitors to the landing page. Count only traffic from qualified channels (founder Slack communities, targeted LinkedIn outreach, Series A-prep newsletters) — exclude generic social traffic and personal network referrals.",
+        "pivotThreshold": "At or below 4% conversion after 1,500+ qualified unique visitors. This signals the pain point framing or offer is not resonating with pre-Series A founders even when targeted directly.",
+        "pressOnThreshold": "At or above 10% conversion sustained across 1,500+ qualified unique visitors, with at least 60% of sign-ups self-identifying as 'raising in next 6 months.'",
+        "measurementMethod": "Google Analytics or Plausible for traffic, Typeform/Tally for sign-ups, UTM tags on every outbound channel. Track founder vs. CFO sign-ups separately.",
+        "timeframe": "30 days of active traffic driving, minimum 1,500 qualified visitors"
+      },
+      {
+        "metric": "Customer interview WTP specificity rate",
+        "measurement": "Percentage of founder interviewees (target persona: pre-Series A, $1-3M raised, 5-15 employees, raising within 6 months) who, when asked 'what would you pay monthly for this,' state a specific dollar figure of $2,500+ without prompting or anchoring from the interviewer. Vague answers ('depends,' 'a few thousand,' 'whatever it costs') count as non-responses.",
+        "pivotThreshold": "At or below 25% of interviewees give a specific $2,500+ figure across 20+ interviews. Indicates the WTP hypothesis is founder-projected, not market-validated.",
+        "pressOnThreshold": "At or above 50% of interviewees state a specific figure of $2,500+/month, with at least 30% stating $4,000+/month, across 20+ interviews with ICP-matched founders.",
+        "measurementMethod": "Structured 30-minute interviews using a fixed script. Ask pricing question after problem discovery, before describing the solution in detail. Log responses in Airtable with verbatim quotes and dollar figures. Two team members code responses independently to avoid wishful interpretation.",
+        "timeframe": "6 weeks to complete 20+ qualified interviews"
+      },
+      {
+        "metric": "Time-to-first-paid-pilot",
+        "measurement": "Calendar days from first substantive conversation with a founder (discovery call, not cold outreach) to a signed pilot agreement with payment terms and a deposit or first invoice paid. Pilot must be a real paid engagement at $2,500+/month, not a free trial or deferred-payment arrangement.",
+        "pivotThreshold": "At or above 60 days for the first paid pilot, OR no paid pilot signed within 75 days of starting founder outreach. Indicates sales friction is too high for an unfunded marketplace to overcome.",
+        "pressOnThreshold": "At or below 30 days from first conversation to signed pilot for the first paying customer, AND at least 3 paid pilots signed within 60 days of starting outreach.",
+        "measurementMethod": "CRM (HubSpot free tier or Notion) logging first-contact date, discovery call date, proposal date, and signed/paid date for every founder lead. Stripe or invoice receipt as proof of payment.",
+        "timeframe": "75 days from first founder discovery call"
+      }
+    ],
+    "decisionFramework": "Treat the WTP interview signal as the leading indicator — if fewer than 25% of ICP-matched founders cite a specific $2,500+ figure, pivot the positioning or persona regardless of other metrics, because no amount of funnel optimization fixes weak demand. Landing page conversion and time-to-pilot are confirming indicators: if WTP is strong but conversion and pilot velocity both fall in the pivot zone, the demand is real but the marketplace wrapper is wrong — consider pivoting to a productized fractional CFO service rather than a two-sided platform. Press on only if at least two of three signals hit the press-on threshold AND the WTP signal is not in the pivot zone."
+  },
+  "completedAt": "2026-05-18T03:59:26.500Z"
+}

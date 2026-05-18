@@ -1,0 +1,26 @@
+{
+  "name": "cohort-copilot",
+  "version": "0.1.0",
+  "description": "CLI tool to research ICP personas, generate landing pages, and validate startup ideas",
+  "type": "module",
+  "bin": {
+    "cohort-copilot": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "eval": "tsx test/run-eval.ts",
+    "clean": "rimraf dist output/test-*"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.55.0",
+    "commander": "^12.1.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0"
+  }
+}

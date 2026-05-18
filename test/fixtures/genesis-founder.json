@@ -1,0 +1,5 @@
+{
+  "ideaParagraph": "We're building a real-time fish health monitoring platform for Atlantic salmon aquaculture operations in Newfoundland and Labrador. Our buoy-mounted sensor arrays measure dissolved oxygen, temperature, pH, and sea lice density across cage clusters every 90 seconds, feeding a dashboard that flags anomalies and triggers automatic feed adjustments via integration with existing feed barge controllers. We catch mortality events 18–36 hours earlier than manual visual inspection, reducing losses that currently average $180K–$400K per event at a typical 1,500-tonne site. We charge $4,200/month per site on a SaaS subscription model.",
+  "founderName": "Keegan Power",
+  "targetMarket": "Atlantic salmon aquaculture operators in Newfoundland, Labrador, and Nova Scotia running 2–20 sea cage sites with 500–3,000 tonnes annual harvest capacity"
+}

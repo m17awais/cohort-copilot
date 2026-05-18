@@ -1,0 +1,45 @@
+{
+  "runId": "2026-05-18T01-44-48",
+  "completedAt": "2026-05-18T01:48:28.974Z",
+  "steps": {
+    "personas": true,
+    "landing": false,
+    "interview": false,
+    "killcriteria": false
+  },
+  "results": [
+    {
+      "fixture": "saas-idea",
+      "runId": "2026-05-18T01-44-48",
+      "success": false,
+      "durationMs": 85558,
+      "errors": {
+        "personas": "Failed to parse personas JSON. Raw response:\nI'll research the AI code review tool market to build evidence-based personas.\nI have strong market data. Let me do one more search on the buyer side — who actually purchases these tools and pain points around incident post-mortems / architectural decisions.\nI have sufficient research. Now I'll produce the JSON output with 5 personas ranked by likelihood of being early paying customers.\n\n{\n  \"researchSummary\": \"The AI code review market is hot but crowded: narrowly defined at \nroughly $400-600 m"
+      },
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-44-48\\saas-idea.json"
+    },
+    {
+      "fixture": "marketplace-idea",
+      "runId": "2026-05-18T01-44-48",
+      "success": false,
+      "durationMs": 62609,
+      "errors": {
+        "personas": "Failed to parse personas JSON. Raw response:\nI'll research the fractional CFO market and competitive landscape before generating the personas.\nI have enough research now to produce the personas. Let me output the JSON.\n\n{\n  \"researchSummary\": \"The fractional CFO market is growing rapidly — \nprojected to reach $6.4 billion by 2028 at 12.4% annual growth, with demand for fractional CFOs up 103% year-over-year\n and \n68% growth in fractional C-suite demand from 2023 to 2024\n. Incumbents like Burkland, Kruze, Pilot, airCFO, Zeni, and Paro domin"
+      },
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-44-48\\marketplace-idea.json"
+    },
+    {
+      "fixture": "hardware-idea",
+      "runId": "2026-05-18T01-44-48",
+      "success": false,
+      "durationMs": 72406,
+      "errors": {
+        "personas": "Failed to parse personas JSON. Raw response:\nI'll research this market before generating the personas.\nI have enough research now. Let me produce the JSON output.\n\n{\n  \"researchSummary\": \"The pharmacy inventory management software and cabinets market was valued at \nUSD 6.62 billion in 2024 and is projected to reach USD 13.03 billion by 2033, growing at a CAGR of 7.77%\n, with \nindependent pharmacies holding the top position, representing 41% of the overall share\n. Independents are under intense pressure — \nthey need automation to counter re"
+      },
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-44-48\\hardware-idea.json"
+    }
+  ],
+  "totalDurationMs": 220573,
+  "successCount": 0,
+  "failureCount": 3
+}

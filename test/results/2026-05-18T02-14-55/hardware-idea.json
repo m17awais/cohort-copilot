@@ -1,0 +1,166 @@
+{
+  "input": {
+    "ideaParagraph": "We're building a sensor-equipped smart shelf system for independent pharmacies that tracks real-time inventory at the SKU level using weight sensors and computer vision. The system automatically generates purchase orders when stock drops below a reorder threshold, integrates with the pharmacy's existing PMS, and flags potential drug diversion by comparing dispensing records against physical inventory. We sell the hardware at cost and charge a $299/month SaaS fee per location.",
+    "founderName": "Priya Nair",
+    "targetMarket": "Independent pharmacies (1–5 locations) in the US with 200–800 SKUs and no automated inventory system"
+  },
+  "runId": "2026-05-18T02-16-59",
+  "errors": {},
+  "personas": {
+    "researchSummary": "The US independent pharmacy market (~19,000 locations, ~$47-80M ARR TAM for this segment) is margin-stressed but underserved by affordable inventory automation and retail-priced diversion detection. Owners already pay $79-$600/mo for PMS, and per-store inventory waste of $20K-$40K/year makes a $299/mo OpEx offering ROI-defensible. The strongest wedge combines cycle-count labor elimination with hospital-grade diversion monitoring brought down to retail scale.",
+    "personas": [
+      {
+        "rank": 1,
+        "role": "Pharmacist-Owner of a 1-3 location independent pharmacy",
+        "companySize": "1-3 locations, 5-20 employees, $3M-$15M annual revenue",
+        "painPoint": "Tens of thousands in cash tied up in slow-moving and expiring inventory while DIR fees and sub-20% gross margins crush cash flow — and I personally eat any shrinkage or diversion loss",
+        "currentWorkaround": "Lead tech eyeballs shelves and maintains a want-book, orders through McKesson Connect or Cardinal Order Express, and the team does a painful full physical inventory once or twice a year for tax shrinkage credit",
+        "willingnessToPay": "Already pays $300-$600/mo for PioneerRx or Rx30; $299/mo is roughly one PMS-equivalent line item and pays back in under 2 months against $20K-$40K/yr in recoverable waste, especially with hardware sold at cost (OpEx not CapEx)",
+        "scoringRationale": "Sole economic buyer, signs checks same day, feels every pain point personally (cash, shrinkage, diversion liability, labor), and the ROI math is unambiguous — fastest path to a closed deal"
+      },
+      {
+        "rank": 2,
+        "role": "Pharmacist-in-Charge / Pharmacy Manager at a 2-5 location independent group",
+        "companySize": "2-5 locations, 15-50 employees, $10M-$40M annual revenue",
+        "painPoint": "I'm accountable for DEA compliance and CII-CV reconciliation across multiple sites but I'm hand-reconciling controlled substance logs weekly and chasing PMS-vs-shelf discrepancies that my owner blames me for",
+        "currentWorkaround": "Weekly manual CII-CV count against dispensing logs, daily cycle counts triggered by PMS discrepancy alerts, spot checks every two weeks, and spreadsheets to track recurring problem SKUs",
+        "willingnessToPay": "Doesn't sign the check but champions the purchase; compares favorably to enterprise diversion tools ($15K-$100K+) they've heard about at conferences and views $299/mo/location as a steal if it eliminates manual reconciliation labor",
+        "scoringRationale": "Strong influencer with daily pain, brings diversion + compliance angle that differentiates the product, but requires owner sign-off so cycle is slightly longer than persona 1"
+      },
+      {
+        "rank": 3,
+        "role": "Multi-location Owner-Operator / Regional Independent Group Principal",
+        "companySize": "3-5 locations, 30-80 employees, $20M-$60M annual revenue",
+        "painPoint": "I can't see real-time inventory or controlled-substance activity across my stores from one dashboard, so working capital is trapped unevenly across locations and I have no early-warning system for diversion at any single site",
+        "currentWorkaround": "Each store runs its own PMS perpetual inventory with periodic full physical counts, store managers email weekly reports, and inter-store transfers are coordinated by phone or text when a stockout hits",
+        "willingnessToPay": "Budget of $1K-$1.5K/mo across locations is comfortable; values multi-site rollup reporting and would pay a premium for it, but expects volume discount on 3+ locations",
+        "scoringRationale": "Higher contract value and stickier once deployed, but longer evaluation cycle, more integration complexity across sites, and may demand custom features before signing"
+      },
+      {
+        "rank": 4,
+        "role": "Lead Pharmacy Technician / Inventory Technician",
+        "companySize": "1-3 locations, 5-20 employees",
+        "painPoint": "I spend hours every week counting shelves, fixing PMS discrepancies, and writing want-books instead of helping patients, and I get blamed when we stock out on a fast-mover or when a CII count is off",
+        "currentWorkaround": "Daily visual shelf checks, handwritten want-book, manual entry into wholesaler ordering portal, and reactive cycle counts whenever PioneerRx or Rx30 flags a mismatch",
+        "willingnessToPay": "Zero direct budget authority but is the loudest internal champion; will demo the product to the owner and validate ROI claims from the daily-user perspective",
+        "scoringRationale": "Critical product champion and daily user, drives adoption and retention, but cannot sign contracts so ranked below economic buyers"
+      },
+      {
+        "rank": 5,
+        "role": "PSAO / Buying Group Technology Director (Good Neighbor, Health Mart, Medicine Shoppe)",
+        "companySize": "Represents 1,000-4,000 affiliated independent pharmacies",
+        "painPoint": "My affiliated pharmacies are losing one per day to margin pressure and I need differentiated tech offerings that improve their economics and stickiness to our group without adding integration headaches",
+        "currentWorkaround": "Negotiates preferred-vendor agreements with PMS providers and wholesaler ordering tools, occasionally pilots inventory analytics like Supplylogix or Datarithm with member pharmacies",
+        "willingnessToPay": "Doesn't pay directly but can drive volume via preferred-partner status; expects revenue share or member discount in exchange for endorsement and co-marketing",
+        "scoringRationale": "Massive channel leverage if won but extremely long sales cycle (6-18 months), requires product maturity and case studies first, so it's a phase-2 motion not an early-customer persona"
+      }
+    ],
+    "topPersona": {
+      "rank": 1,
+      "role": "Pharmacist-Owner of a 1-3 location independent pharmacy",
+      "companySize": "1-3 locations, 5-20 employees, $3M-$15M annual revenue",
+      "painPoint": "Tens of thousands in cash tied up in slow-moving and expiring inventory while DIR fees and sub-20% gross margins crush cash flow — and I personally eat any shrinkage or diversion loss",
+      "currentWorkaround": "Lead tech eyeballs shelves and maintains a want-book, orders through McKesson Connect or Cardinal Order Express, and the team does a painful full physical inventory once or twice a year for tax shrinkage credit",
+      "willingnessToPay": "Already pays $300-$600/mo for PioneerRx or Rx30; $299/mo is roughly one PMS-equivalent line item and pays back in under 2 months against $20K-$40K/yr in recoverable waste, especially with hardware sold at cost (OpEx not CapEx)",
+      "scoringRationale": "Sole economic buyer, signs checks same day, feels every pain point personally (cash, shrinkage, diversion liability, labor), and the ROI math is unambiguous — fastest path to a closed deal"
+    }
+  },
+  "interviewScript": {
+    "targetPersona": "Pharmacist-owners of 1-3 location independent pharmacies managing inventory, cash flow, and shrinkage risk personally",
+    "intro": "Thanks so much for taking the time today — I know running an independent pharmacy means you're being pulled in ten directions at once. I'm not here to sell you anything; I'm doing research to understand how independent pharmacy owners actually manage inventory, cash flow, and the day-to-day operational headaches behind the counter. I'd love to just hear about how things really work in your pharmacy, the good and the ugly. Everything you share stays confidential, and there are no right or wrong answers.",
+    "questions": [
+      {
+        "rank": 1,
+        "question": "Walk me through the last time you discovered you'd lost money on inventory — whether it was an expired bottle, a discrepancy, or something that walked off the shelf. What did that cost you, and what did you do about it?",
+        "rationale": "Reveals real, quantified pain with a specific dollar amount tied to a recent event. If they can name a number ($5K+ in expired C-IIs, etc.), that's a hard WTP anchor. Vague answers signal the pain isn't top-of-mind.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 2,
+        "question": "Over the past year, what have you spent money on — software, services, consultants, anything — to try to get a better handle on inventory or shrinkage?",
+        "rationale": "Past spending is the strongest WTP signal. Reveals existing budget line items, vendor relationships (Pharmacy Marketplace, RxSafe, etc.), and whether they treat this as a real problem worth paying to solve.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 3,
+        "question": "If you had to estimate, how much cash do you have tied up in inventory right now versus a year ago — and how do you feel about that number?",
+        "rationale": "Tests whether they actually know their inventory carrying cost and whether it's trending in a painful direction. A specific, emotional answer ('$180K and it's killing me, my DSO is destroying my line of credit') indicates urgent willingness to pay for relief.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 4,
+        "question": "Tell me about the last full physical inventory count you did. How long did it take, who did it, and what did you find?",
+        "rationale": "Reveals current process pain, labor cost, and whether they uncovered shrinkage/diversion. The story will surface emotional intensity and frequency of the workaround.",
+        "signalType": "behavior"
+      },
+      {
+        "rank": 5,
+        "question": "Who in the pharmacy owns reordering day-to-day, and what does that process actually look like — from noticing something's low to the order going out?",
+        "rationale": "Maps the real workflow (lead tech, want-book, McKesson Connect/Cardinal). Reveals decision-makers, tools in play, and friction points without leading them.",
+        "signalType": "behavior"
+      },
+      {
+        "rank": 6,
+        "question": "Have you ever suspected — or confirmed — diversion by an employee? Walk me through what happened.",
+        "rationale": "High-emotion, high-stakes topic. If they have a story, diversion detection becomes a top-tier value driver. If they brush it off, it's a 'nice-to-have' not a 'must-have.'",
+        "signalType": "pain"
+      },
+      {
+        "rank": 7,
+        "question": "What does your current PMS — PioneerRx, Rx30, Liberty, whatever you're on — do well for inventory, and where does it fall short?",
+        "rationale": "Establishes the existing tool baseline and integration expectations. Reveals gaps that aren't being filled by their $300-600/mo PMS spend and what they wish it did.",
+        "signalType": "alternatives"
+      },
+      {
+        "rank": 8,
+        "question": "When DIR fees hit or reimbursement comes back lower than expected, what's the first lever you pull to protect cash flow?",
+        "rationale": "Reveals what they actually do under financial pressure — cut staff, delay orders, return product to wholesaler. Surfaces whether inventory optimization is on their radar as a cash-flow lever.",
+        "signalType": "context"
+      },
+      {
+        "rank": 9,
+        "question": "What slow-movers are sitting on your shelves right now that you regret ordering, and how did they end up there?",
+        "rationale": "Surfaces concrete examples of forecasting/ordering failure and reveals whether the owner has visibility into dead stock. Specific SKU stories indicate the pain is felt, not abstract.",
+        "signalType": "pain"
+      },
+      {
+        "rank": 10,
+        "question": "What's taking up most of your mental energy as an owner these days — what would you say is your biggest operational headache right now?",
+        "rationale": "Open-ended priority check. If inventory/shrinkage doesn't make their top 3 unprompted, this market may be cold for them despite the underlying problem being real.",
+        "signalType": "context"
+      }
+    ],
+    "closingPrompt": "This has been incredibly helpful — thank you. Two quick things before we wrap: first, who else do you know running an independent pharmacy that I should talk to about how they manage this stuff? And second, would it be okay if I circled back in a few weeks once I've talked to more owners, to share what I'm learning and get your reaction?"
+  },
+  "killCriteria": {
+    "reviewDate": "60 days after landing page launch and start of customer discovery sprint",
+    "signals": [
+      {
+        "metric": "Landing page waitlist conversion rate",
+        "measurement": "Unique visitors who submit the waitlist form (with pharmacy name + email) divided by total unique visitors, filtered to traffic from targeted channels (independent pharmacy associations, NCPA forums, targeted LinkedIn outreach to pharmacist-owners, paid search on relevant keywords). Exclude generic/cold traffic.",
+        "pivotThreshold": "At or below 4% conversion after 500+ qualified unique visitors. For a high-pain, narrow B2B audience seeing a tailored message, sub-4% suggests the value prop isn't landing even with the right eyeballs.",
+        "pressOnThreshold": "At or above 8% conversion across 500+ qualified unique visitors, with at least 40 waitlist sign-ups from verifiable independent pharmacy owners/managers.",
+        "measurementMethod": "Google Analytics or Plausible for traffic; form submissions tracked in HubSpot or Airtable; manually verify each sign-up's role/pharmacy via LinkedIn or pharmacy website to filter out noise.",
+        "timeframe": "30 days of active traffic driving, minimum 500 qualified unique visitors"
+      },
+      {
+        "metric": "Customer interview WTP responses",
+        "measurement": "Percentage of completed 30-min interviews with pharmacist-owners (target persona) in which the interviewee unprompted or lightly-prompted states a specific dollar amount per month they would pay for the described solution. Vague answers ('sounds valuable', 'depends') do not count — only concrete numbers count.",
+        "pivotThreshold": "At or below 25% of interviewees state a specific dollar amount, OR median stated WTP is below $150/month/location (half of asking price), across 15+ interviews.",
+        "pressOnThreshold": "At or above 45% of interviewees state a specific dollar amount AND median stated WTP is at or above $250/month/location, across 15+ interviews.",
+        "measurementMethod": "Structured discovery interviews via Zoom; record (with consent) and transcribe via Otter or Fathom; tag each interview transcript for WTP mention and dollar amount in a shared spreadsheet.",
+        "timeframe": "45 days, minimum 15 completed interviews with verified pharmacist-owners of 1-3 location independents"
+      },
+      {
+        "metric": "Time-to-first-paid-pilot",
+        "measurement": "Calendar days from the first discovery conversation with any prospect to a signed pilot agreement with non-zero dollars committed (even a discounted pilot fee counts; free pilots do NOT count). Measured from the very first conversation of the discovery sprint.",
+        "pivotThreshold": "No signed paid pilot within 90 days of the first discovery conversation, despite 20+ prospect conversations. Indicates either the buyer doesn't feel the pain acutely enough to act or the offering has unresolved friction (hardware install fear, integration risk, regulatory concern).",
+        "pressOnThreshold": "At least one signed paid pilot agreement within 60 days of first discovery conversation, with at least 2 additional prospects in active contract negotiation.",
+        "measurementMethod": "CRM (HubSpot free tier or Notion) logging every prospect conversation with date stamps; pilot agreements tracked with signed-date and dollar amount in the same CRM.",
+        "timeframe": "90-day window from first discovery conversation"
+      }
+    ],
+    "decisionFramework": "Treat signals 2 and 3 (WTP specificity and paid pilot velocity) as the dominant indicators — they reflect actual buying intent from the target persona, which matters far more than top-of-funnel curiosity. If signal 1 (landing page) hits pivot but signals 2 and 3 hit press-on, the problem is marketing/messaging, not the idea — press on and fix the funnel. If signal 1 is strong but signals 2 and 3 both hit pivot, you have a curiosity magnet but no buyer — pivot the offering, pricing model, or persona. Killing the idea entirely requires at least two of three signals at pivot threshold by the 60-day review."
+  },
+  "completedAt": "2026-05-18T02:17:57.310Z"
+}

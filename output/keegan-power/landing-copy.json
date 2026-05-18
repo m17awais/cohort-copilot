@@ -1,0 +1,42 @@
+{
+  "heroHeadline": "See a Mortality Event Coming 18 Hours Early",
+  "heroSubheadline": "Buoy-mounted sensors track dissolved oxygen, temperature, pH, and sea lice density across your cage clusters every 90 seconds — alerting your team before a $200K loss becomes irreversible. Built for NL and Nova Scotia salmon operations.",
+  "heroCtaText": "Book a Site Demo",
+  "valueProps": [
+    {
+      "headline": "18-Hour Early Warning on Mortality Events",
+      "body": "Our DO and temperature anomaly detection catches the conditions that precede mortality events before visual inspection can — giving your team time to respond, not just record. Average loss prevented per event: $220K.",
+      "icon": "🔔"
+    },
+    {
+      "headline": "Automatic Feed Adjustments, No Manual Intervention",
+      "body": "Sensor readings integrate directly with your feed barge controller. When dissolved oxygen drops, feed rates adjust automatically. Your staff stops babysitting equipment and starts managing the exception.",
+      "icon": "🎛️"
+    },
+    {
+      "headline": "Audit-Ready Compliance Trail for DFO and Insurers",
+      "body": "Every sensor reading, alert, and response action is logged with a timestamp and geo-reference. Your underwriter wants digital monitoring evidence. Now you have it — exportable in one click.",
+      "icon": "📋"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does installation work at a remote NL site?",
+      "answer": "Our team does a site visit to mount buoy arrays and wire the feed barge integration. Typical installation is 2 days per site. We handle the satellite uplink for connectivity at offshore locations with no cell coverage."
+    },
+    {
+      "question": "What does the $4,200/month subscription include?",
+      "answer": "All sensor hardware at cost (one-time purchase), real-time dashboard access, automated alerting via SMS and app, feed barge API integration, monthly reporting for DFO/insurance submissions, and 24/7 support during harvest cycles."
+    },
+    {
+      "question": "What happens if a sensor fails offshore?",
+      "answer": "We monitor sensor health remotely and dispatch a replacement buoy within 48 hours. Your dashboard shows sensor uptime, and the alert system flags any monitoring gaps so you never assume coverage you don't have."
+    },
+    {
+      "question": "Does this work with our existing PMS or feed barge system?",
+      "answer": "We integrate with the major Atlantic Canadian feed barge controller brands (Akvasmart, Arvo-Tec, Steinsvik). Custom integrations are available for legacy systems — we've built them before."
+    }
+  ],
+  "finalCtaHeadline": "Stop Flying Blind Between Diver Checks",
+  "finalCtaSubtext": "Book a 30-minute demo and we'll show you a live feed from an NL site plus model the ROI for your specific operation."
+}

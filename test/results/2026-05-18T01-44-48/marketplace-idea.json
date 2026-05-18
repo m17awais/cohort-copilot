@@ -1,0 +1,12 @@
+{
+  "input": {
+    "ideaParagraph": "We're building a two-sided marketplace that connects independent fractional CFOs with seed-stage startups that can't yet afford a full-time CFO. Fractional CFOs set their own rates and availability, and founders get matched based on their industry, stage, and specific financial challenge — whether that's fundraising prep, unit economics modeling, or cash-flow crisis management. We take a 15% platform fee on the first six months of each engagement.",
+    "founderName": "Marcus Rivera",
+    "targetMarket": "Seed and pre-Series A founders (< $3M raised) and experienced CFOs looking for flexible portfolio work"
+  },
+  "runId": "2026-05-18T01-46-13",
+  "errors": {
+    "personas": "Failed to parse personas JSON. Raw response:\nI'll research the fractional CFO market and competitive landscape before generating the personas.\nI have enough research now to produce the personas. Let me output the JSON.\n\n{\n  \"researchSummary\": \"The fractional CFO market is growing rapidly — \nprojected to reach $6.4 billion by 2028 at 12.4% annual growth, with demand for fractional CFOs up 103% year-over-year\n and \n68% growth in fractional C-suite demand from 2023 to 2024\n. Incumbents like Burkland, Kruze, Pilot, airCFO, Zeni, and Paro domin"
+  },
+  "completedAt": "2026-05-18T01:47:16.566Z"
+}

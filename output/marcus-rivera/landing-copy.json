@@ -1,0 +1,42 @@
+{
+  "heroHeadline": "Series A-Ready Financials. Without The $400K CFO.",
+  "heroSubheadline": "Get matched with a fractional CFO who's taken startups through Series A — so your model, metrics, and cap table survive partner meetings. No more YC template duct tape.",
+  "heroCtaText": "Get Matched In 48 Hours",
+  "valueProps": [
+    {
+      "headline": "Matched To Your Raise, Not A Roster",
+      "body": "Tell us your stage, industry, and what's broken — whether it's unit economics, fundraise prep, or cap table cleanup. We match you with a CFO who's done your exact raise before, not whoever's available.",
+      "icon": "🎯"
+    },
+    {
+      "headline": "A Model That Survives Term Sheets",
+      "body": "Your fractional CFO rebuilds your spreadsheet into a defensible, investor-grade model with the metrics partners actually pressure-test. Walk into your Series A knowing exactly what good looks like.",
+      "icon": "📊"
+    },
+    {
+      "headline": "$3-6K/Month, Not $400K/Year",
+      "body": "Pay for the firepower you need for the 4-6 months that matter, then scale down. No recruiter fees, no equity grants, no full-time hire you can't afford yet.",
+      "icon": "💸"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How is this different from my accelerator's office hours or my investor's platform team?",
+      "answer": "Office hours give you 30 minutes of generic advice. Your investor's platform team has 80 other portfolio companies and isn't building your model with you. Our fractional CFOs work hands-on inside your business for 10-40 hours a month — owning the model, the metrics, and the data room until you close."
+    },
+    {
+      "question": "What kind of CFOs are on the platform?",
+      "answer": "Operators who've been CFO or VP Finance at venture-backed startups and taken companies through seed-to-Series-B raises. Every CFO is vetted for startup fundraise experience — no Big 4 auditors trying to moonlight."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "CFOs set their own rates, typically $3,000-$6,000/month for fundraise prep engagements over 3-6 months. We take a 15% platform fee built into that rate for the first six months — no separate invoices, no surprise costs."
+    },
+    {
+      "question": "How fast can I start?",
+      "answer": "Most founders get 2-3 matched CFO intros within 48 hours of submitting their brief. You interview them, pick your fit, and can have a signed engagement and kickoff within a week."
+    }
+  ],
+  "finalCtaHeadline": "Your Series A Won't Wait. Neither Should Your CFO.",
+  "finalCtaSubtext": "Submit a 5-minute brief and we'll send you 2-3 matched fractional CFOs within 48 hours — no commitment, no fee until you hire."
+}

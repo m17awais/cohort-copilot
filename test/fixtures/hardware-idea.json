@@ -1,0 +1,5 @@
+{
+  "ideaParagraph": "We're building a sensor-equipped smart shelf system for independent pharmacies that tracks real-time inventory at the SKU level using weight sensors and computer vision. The system automatically generates purchase orders when stock drops below a reorder threshold, integrates with the pharmacy's existing PMS, and flags potential drug diversion by comparing dispensing records against physical inventory. We sell the hardware at cost and charge a $299/month SaaS fee per location.",
+  "founderName": "Priya Nair",
+  "targetMarket": "Independent pharmacies (1–5 locations) in the US with 200–800 SKUs and no automated inventory system"
+}

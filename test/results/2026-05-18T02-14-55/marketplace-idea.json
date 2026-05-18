@@ -1,0 +1,166 @@
+{
+  "input": {
+    "ideaParagraph": "We're building a two-sided marketplace that connects independent fractional CFOs with seed-stage startups that can't yet afford a full-time CFO. Fractional CFOs set their own rates and availability, and founders get matched based on their industry, stage, and specific financial challenge — whether that's fundraising prep, unit economics modeling, or cash-flow crisis management. We take a 15% platform fee on the first six months of each engagement.",
+    "founderName": "Marcus Rivera",
+    "targetMarket": "Seed and pre-Series A founders (< $3M raised) and experienced CFOs looking for flexible portfolio work"
+  },
+  "runId": "2026-05-18T02-16-00",
+  "errors": {},
+  "personas": {
+    "researchSummary": "The fractional CFO market is projected to reach $6.4B by 2028 growing at 12.4% annually, with marketplace platforms expected to handle 50% of matches by 2028 and seed-stage founders typically spending $1,500-$5,000/month for 10-20 hours of strategic finance support. Incumbents like Paro, Toptal, Burkland, and Kruze either suffer from quality variability, bundled lock-in, or stage mismatch, while free workarounds like LinkedIn intros, bookkeepers stretched into CFO-lite roles, and AI tools like Zeni and Futureproof represent the biggest competitive threat. The seed-stage slice (sub-$3M raised) is price-sensitive but has acute, time-bound needs around fundraising prep, unit economics, and cash crisis management that AI cannot fully address.",
+    "personas": [
+      {
+        "rank": 1,
+        "role": "Seed-stage technical founder/CEO preparing for Series A",
+        "companySize": "5-15 employees, pre-Series A, $1-3M raised",
+        "painPoint": "I have a Series A pitch in 3 months and my financial model is a spreadsheet I built at 2am — investors will tear it apart and I have no idea how to defend my unit economics or build a defensible forecast",
+        "currentWorkaround": "Cobbling together Carta calculators, YC templates, Finmark, free advice from their lead investor, and stretching their bookkeeper beyond their actual capability",
+        "willingnessToPay": "$3,000-$5,000/month for a 3-6 month fundraising sprint engagement, already spending $400-$900/month on bookkeeping and $500/month on modeling tools — total budget elasticity proven",
+        "scoringRationale": "Acute time-bound pain with clear ROI (a successful raise dwarfs the $18-30K engagement cost), strong investor pressure as catalyst, and the 6-month fee cap aligns perfectly with fundraising cycle length"
+      },
+      {
+        "rank": 2,
+        "role": "Experienced fractional CFO building a portfolio practice",
+        "companySize": "Solo practitioner, 3-6 client capacity, 15+ years finance experience",
+        "painPoint": "I left my VP Finance role to go independent but client acquisition is brutal — LinkedIn outbound is slow, referrals are lumpy, and I have 2 open slots burning through my runway",
+        "currentWorkaround": "LinkedIn outreach, posting on Twitter/X, asking former colleagues for intros, listing on Paro/Toptal where they take 20%+ permanently and place them with random-fit clients",
+        "willingnessToPay": "Willing to give up 15% of first 6 months ($1,350-$4,500 per match) for qualified stage-matched leads versus permanent 20-30% markup on competing platforms — strong preference for capped-fee model",
+        "scoringRationale": "Supply-side is critical for marketplace liquidity, 114K fractional CFOs on LinkedIn signals abundant supply, and the capped 15% fee is meaningfully better than Paro/Toptal's perpetual take — but they have free alternatives in their network"
+      },
+      {
+        "rank": 3,
+        "role": "Seed-stage founder in cash-flow crisis",
+        "companySize": "8-20 employees, seed-funded, 6-9 months runway remaining",
+        "painPoint": "Our burn is too high, I don't know if I should cut headcount or push for a bridge, and I need someone senior to help me triage this in the next two weeks before the board meeting",
+        "currentWorkaround": "Panic spreadsheets, calls with their lead investor, asking other founders for referrals, sometimes hiring a CFO via warm intro at premium rates without vetting",
+        "willingnessToPay": "$4,000-$8,000/month for short intensive 2-3 month engagement, willing to pay premium for speed-to-match (under 2 weeks) given existential urgency",
+        "scoringRationale": "Highest urgency persona with immediate willingness to transact, but smaller addressable volume than fundraising-prep cohort and shorter engagement length caps platform revenue"
+      },
+      {
+        "rank": 4,
+        "role": "Seed-stage non-technical founder of vertical SaaS or consumer startup",
+        "companySize": "10-25 employees, $2-3M raised, $500K-$2M ARR",
+        "painPoint": "My industry isn't standard SaaS — I'm in hardware/consumer/healthtech and the generalist firms like Kruze don't get my unit economics, but I can't justify a full-time CFO yet",
+        "currentWorkaround": "Hiring boutique firms that don't fit their stage, using a controller-level person stretched into strategic work, or relying on a board member with relevant operating experience",
+        "willingnessToPay": "$2,500-$5,000/month, comparable to Paro's $399-899/month base plus CFO hours or Zeni's $1,599+ advisory tier, looking for industry-specific match over price",
+        "scoringRationale": "Underserved by incumbents creates clear differentiation opportunity, but smaller cohort than venture SaaS and harder to aggregate industry-specific CFO supply early on"
+      },
+      {
+        "rank": 5,
+        "role": "Lead seed investor or board member sourcing CFOs for portfolio companies",
+        "companySize": "Seed VC firm with 15-40 portfolio companies",
+        "painPoint": "Three of my portcos need fractional CFO help this quarter for Series A prep and I'm tired of being the matchmaker — my personal Rolodex is tapped and the quality is inconsistent",
+        "currentWorkaround": "Personal network introductions, recommending Burkland/Kruze, sharing a spreadsheet of vetted operators across the portfolio, posting in VC Slack communities",
+        "willingnessToPay": "Doesn't pay directly but influences thousands in spend per portfolio company — high-value channel partner who could drive concentrated demand if platform earns trust",
+        "scoringRationale": "Influential catalyst persona with high deal-flow potential, but indirect buyer who won't be the first to swipe a credit card — better as a distribution channel than a primary ICP"
+      }
+    ],
+    "topPersona": {
+      "rank": 1,
+      "role": "Seed-stage technical founder/CEO preparing for Series A",
+      "companySize": "5-15 employees, pre-Series A, $1-3M raised",
+      "painPoint": "I have a Series A pitch in 3 months and my financial model is a spreadsheet I built at 2am — investors will tear it apart and I have no idea how to defend my unit economics or build a defensible forecast",
+      "currentWorkaround": "Cobbling together Carta calculators, YC templates, Finmark, free advice from their lead investor, and stretching their bookkeeper beyond their actual capability",
+      "willingnessToPay": "$3,000-$5,000/month for a 3-6 month fundraising sprint engagement, already spending $400-$900/month on bookkeeping and $500/month on modeling tools — total budget elasticity proven",
+      "scoringRationale": "Acute time-bound pain with clear ROI (a successful raise dwarfs the $18-30K engagement cost), strong investor pressure as catalyst, and the 6-month fee cap aligns perfectly with fundraising cycle length"
+    }
+  },
+  "interviewScript": {
+    "targetPersona": "Seed-stage technical founder/CEO with $1-3M raised and 5-15 employees, actively preparing for Series A within the next 3-6 months.",
+    "intro": "Thanks for taking the time to chat. I'm researching how technical founders at the seed stage handle the financial side of preparing for a Series A — not selling anything, just trying to understand what the journey actually looks like. I'd love to hear about your specific experience, including the messy parts. Feel free to be blunt; the more honest you are, the more useful this conversation is.",
+    "questions": [
+      {
+        "rank": 1,
+        "question": "Walk me through the last time you spent money — any amount — to get help with your financial model, fundraising prep, or unit economics. What did you pay for, who did you pay, and what triggered the decision to open your wallet?",
+        "rationale": "Past spending is the strongest WTP signal. Reveals actual budget, what category of help they value enough to pay for, and the trigger event. Meaningful answer: they name a specific vendor/consultant, dollar amount, and the precipitating crisis.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 2,
+        "question": "What's your current monthly spend across bookkeeping, accounting tools, financial modeling software, and any advisors or consultants touching your numbers? Can you break it down line by line?",
+        "rationale": "Quantifies total finance-stack budget and proves elasticity. If they can rattle off $400 bookkeeper + $500 Finmark + $X advisor, the budget for a $3-5K/mo CFO is plausibly additive or substitutive. Vague answers signal low priority.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 3,
+        "question": "Have you ever hired or seriously considered hiring a fractional CFO, finance consultant, or ex-VC to help with fundraising prep? Tell me what happened — what you looked at, what it would have cost, and why you did or didn't pull the trigger.",
+        "rationale": "Directly tests whether they've already shopped this category. Reveals price points they've encountered, objections, and decision criteria. A 'yes, I quoted three people at $5K/mo' answer is gold; 'never crossed my mind' is a red flag.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 4,
+        "question": "Tell me about the last time your financial model caused you real pain — maybe an investor question you couldn't answer, a board meeting that went sideways, or a 2am realization. What happened?",
+        "rationale": "Surfaces the emotional weight and frequency of the pain. Specific stories validate the persona's pain point; inability to recall any incident suggests pain is theoretical.",
+        "signalType": "pain"
+      },
+      {
+        "rank": 5,
+        "question": "When you last needed to figure something out about your unit economics or forecast, what did you actually do — step by step? Who did you ask, what tools did you open, how long did it take?",
+        "rationale": "Reveals the actual workaround stack (Carta, YC templates, Finmark, lead investor pings, bookkeeper). Time spent = hidden cost. Behavior beats stated preference.",
+        "signalType": "behavior"
+      },
+      {
+        "rank": 6,
+        "question": "How is your Series A prep going right now? What are the top 2-3 financial things keeping you up at night this quarter?",
+        "rationale": "Anchors the conversation in their current reality and surfaces top-of-mind pains unprompted. Tests whether unit economics/model defensibility actually makes their list versus other concerns (hiring, product, GTM).",
+        "signalType": "context"
+      },
+      {
+        "rank": 7,
+        "question": "Of all the things you've tried — Finmark, templates, your bookkeeper, advice from your lead — what specifically fell short, and what did you wish it had done instead?",
+        "rationale": "Diagnoses gaps in the current alternative stack. Specific complaints ('my bookkeeper can't model scenarios', 'templates don't fit my SaaS+hardware model') reveal underserved needs and de-risk the solution direction.",
+        "signalType": "alternatives"
+      },
+      {
+        "rank": 8,
+        "question": "If your Series A pitch were tomorrow, which slide or section of your deck would you be most afraid an investor digs into? Why?",
+        "rationale": "Surfaces self-aware weakness and where they'd most value expert help. Defensibility of unit economics, cohort retention, or forecast assumptions are the likely answers — confirms the wedge.",
+        "signalType": "pain"
+      },
+      {
+        "rank": 9,
+        "question": "When you've gotten financial help from your lead investor or other free sources, what's been useful and what's been frustrating about relying on that?",
+        "rationale": "Tests whether 'free advice' is a sufficient substitute or if its limits (availability, conflict of interest, depth) create willingness to pay for dedicated help.",
+        "signalType": "alternatives"
+      },
+      {
+        "rank": 10,
+        "question": "How did other founders in your network handle Series A financial prep? Anyone you watched do it really well — or really badly — and what did they do differently?",
+        "rationale": "Reveals social proof patterns, what 'good' looks like in their reference group, and uncovers competitors or playbooks already circulating. Also opens referral pathways.",
+        "signalType": "context"
+      }
+    ],
+    "closingPrompt": "This has been incredibly helpful — thank you. Two quick asks: first, who are two or three other founders at a similar stage you think I should talk to who are wrestling with the same Series A prep challenges? And second, would you be open to a quick follow-up in a few weeks as I learn more from these conversations?"
+  },
+  "killCriteria": {
+    "reviewDate": "45 days after landing page launch and parallel customer discovery sprint kickoff",
+    "signals": [
+      {
+        "metric": "Landing page waitlist conversion rate (founder-side)",
+        "measurement": "Unique visitors who submit the waitlist form (email + company stage + fundraising timeline) divided by total unique visitors, segmented to traffic from targeted channels (founder Slack communities, LinkedIn outreach to seed-stage CEOs, relevant newsletters). Exclude generic/untargeted traffic.",
+        "pivotThreshold": "At or below 4% conversion after 1,500+ unique targeted visitors — indicates the value prop does not resonate even with a qualified audience",
+        "pressOnThreshold": "At or above 8% conversion sustained across at least 1,500 unique targeted visitors, with at least 40% of sign-ups self-identifying as currently fundraising or fundraising within 6 months",
+        "measurementMethod": "Plausible or PostHog for traffic analytics + Typeform/Tally for waitlist capture with UTM tagging by channel. Review weekly cohorts to detect channel-specific bias.",
+        "timeframe": "30 days of active traffic acquisition with at least $1,500 ad spend or 200+ manual outreach touches"
+      },
+      {
+        "metric": "Customer interview WTP responses",
+        "measurement": "Percentage of completed 30-min interviews with seed-stage founders matching the ICP where the interviewee voluntarily states a specific dollar figure they would pay per month for a fractional CFO engagement, without being given a price anchor by the interviewer.",
+        "pivotThreshold": "At or below 30% of interviewees state a specific dollar amount, OR the median stated WTP is below $2,000/month (signaling the $3-5K sprint thesis is mispriced)",
+        "pressOnThreshold": "At or above 50% of interviewees state a specific dollar amount unprompted, with median stated WTP at or above $3,000/month and at least 25% expressing willingness to start within 60 days",
+        "measurementMethod": "Structured interview script with a standardized 'pricing' section near the end. Log each response in a Notion/Airtable tracker with verbatim quote, stated dollar amount, and urgency indicator. Minimum 25 completed ICP interviews before evaluation.",
+        "timeframe": "6 weeks of interview sprint, targeting 4-5 interviews per week"
+      },
+      {
+        "metric": "Time-to-first-paid-pilot",
+        "measurement": "Calendar days elapsed from the first substantive conversation with a qualified founder (ICP-fit, actively fundraising or modeling pain) to a signed pilot agreement with a non-zero deposit or first invoice paid. Track for the first 3 pilot attempts.",
+        "pivotThreshold": "At or above 60 days for the first signed paid pilot, OR fewer than 2 paid pilots signed within 90 days of starting concierge outreach — indicates the urgency and trust gap is too wide",
+        "pressOnThreshold": "First paid pilot signed within 30 days of first conversation, and at least 3 paid pilots signed within 90 days at $2,500+/month each (concierge-matched, no platform required yet)",
+        "measurementMethod": "CRM (HubSpot free or Attio) with timestamped stages: First Convo → Matched with CFO → Pilot Proposal Sent → Agreement Signed → First Invoice Paid. Run as a manual concierge service before building marketplace infra.",
+        "timeframe": "90 days from first founder conversation"
+      }
+    ],
+    "decisionFramework": "Treat signal #3 (time-to-first-paid-pilot) as the dominant signal — paid behavior outweighs stated interest, so even strong landing page and interview numbers do not justify pressing on if no one pays within 90 days. Signals #1 and #2 are supporting evidence: both must clear their press-on thresholds to confirm demand is broad and priced correctly, not just driven by one or two desperate founders. If 2 of 3 signals hit pivot thresholds, pivot the wedge (e.g., narrow to fundraising-sprint-only, productize as a fixed-price service, or drop the marketplace model in favor of an agency)."
+  },
+  "completedAt": "2026-05-18T02:16:59.020Z"
+}

@@ -1,0 +1,45 @@
+{
+  "runId": "2026-05-18T01-41-10",
+  "completedAt": "2026-05-18T01:41:10.618Z",
+  "steps": {
+    "personas": true,
+    "landing": false,
+    "interview": false,
+    "killcriteria": false
+  },
+  "results": [
+    {
+      "fixture": "saas-idea",
+      "runId": "2026-05-18T01-41-10",
+      "success": false,
+      "durationMs": 32,
+      "errors": {
+        "personas": "Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted"
+      },
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-41-10\\saas-idea.json"
+    },
+    {
+      "fixture": "marketplace-idea",
+      "runId": "2026-05-18T01-41-10",
+      "success": false,
+      "durationMs": 1,
+      "errors": {
+        "personas": "Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted"
+      },
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-41-10\\marketplace-idea.json"
+    },
+    {
+      "fixture": "hardware-idea",
+      "runId": "2026-05-18T01-41-10",
+      "success": false,
+      "durationMs": 1,
+      "errors": {
+        "personas": "Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted"
+      },
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-41-10\\hardware-idea.json"
+    }
+  ],
+  "totalDurationMs": 34,
+  "successCount": 0,
+  "failureCount": 3
+}

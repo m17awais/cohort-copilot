@@ -1,0 +1,12 @@
+{
+  "input": {
+    "ideaParagraph": "We're building a sensor-equipped smart shelf system for independent pharmacies that tracks real-time inventory at the SKU level using weight sensors and computer vision. The system automatically generates purchase orders when stock drops below a reorder threshold, integrates with the pharmacy's existing PMS, and flags potential drug diversion by comparing dispensing records against physical inventory. We sell the hardware at cost and charge a $299/month SaaS fee per location.",
+    "founderName": "Priya Nair",
+    "targetMarket": "Independent pharmacies (1–5 locations) in the US with 200–800 SKUs and no automated inventory system"
+  },
+  "runId": "2026-05-18T01-47-16",
+  "errors": {
+    "personas": "Failed to parse personas JSON. Raw response:\nI'll research this market before generating the personas.\nI have enough research now. Let me produce the JSON output.\n\n{\n  \"researchSummary\": \"The pharmacy inventory management software and cabinets market was valued at \nUSD 6.62 billion in 2024 and is projected to reach USD 13.03 billion by 2033, growing at a CAGR of 7.77%\n, with \nindependent pharmacies holding the top position, representing 41% of the overall share\n. Independents are under intense pressure — \nthey need automation to counter re"
+  },
+  "completedAt": "2026-05-18T01:48:28.972Z"
+}

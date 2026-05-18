@@ -1,0 +1,69 @@
+{
+  "input": {
+    "ideaParagraph": "We're building an AI-powered code review tool that integrates directly into GitHub pull requests. Unlike existing linters, our tool understands business context — it flags not just syntax errors but logic that contradicts the team's documented architecture decisions and past incident post-mortems. It learns from each codebase and gives reviewers a prioritized list of the 3 most important concerns rather than overwhelming them with 200 lint warnings.",
+    "founderName": "Sarah Chen",
+    "targetMarket": "Engineering teams at Series A–C SaaS companies with 10–50 engineers"
+  },
+  "runId": "2026-05-18T01-49-18",
+  "errors": {},
+  "personas": {
+    "researchSummary": "The AI code review market is growing rapidly ($750M-$6.7B in 2025 depending on scope) with crowded competition (CodeRabbit, Greptile, Graphite, Copilot) but a clear unmet need: tools that ground reviews in team-specific architectural context and post-mortems while prioritizing signal over noise. Series A-C SaaS teams with 10-50 engineers spend $3K-$30K/year on review tooling and lose ~5.8 hours/dev/week to review bottlenecks, making ROI conversations easy. Buying committees typically include VP Eng (economic buyer), CTO (strategic sponsor), Staff engineers (technical champions), and increasingly DevEx leads at Series B+.",
+    "personas": [
+      {
+        "rank": 1,
+        "role": "VP of Engineering",
+        "companySize": "30-50 engineers, Series B/C SaaS",
+        "painPoint": "My senior engineers are drowning in PR reviews and keep flagging the same architectural mistakes we documented in ADRs months ago — PRs sit idle for days and we're shipping slower despite Copilot making code generation faster",
+        "currentWorkaround": "Combination of CodeRabbit or Copilot Code Review for surface-level checks, mandatory ADR documentation, rotating review duty, and senior engineers manually enforcing architectural standards in comments",
+        "willingnessToPay": "$15K-$25K/year ($25-40/dev/month) — already approving $20K+/year for Copilot Business and views AI code review as additive line item with clear ROI against $237K/year in lost productivity",
+        "scoringRationale": "Controls budget, feels the velocity pain most acutely as a tracked KPI, and is the primary economic buyer at Series B/C stage where ADR/post-mortem practices are mature enough to leverage"
+      },
+      {
+        "rank": 2,
+        "role": "Staff/Principal Engineer or Tech Lead",
+        "companySize": "20-50 engineers, Series B/C SaaS",
+        "painPoint": "I'm the human bottleneck — every PR waits on me because I'm the only one who remembers the post-mortem from the Q2 outage and why we don't do database calls in that service, and I'm leaving the same comments over and over",
+        "currentWorkaround": "Manually crafted prompts for Claude Code or Cursor agents seeded with STANDARDS.md files, custom GitHub Actions, and personally reviewing every architecturally-significant PR",
+        "willingnessToPay": "Will champion $20-40/dev/month tools internally; personally evangelizes via POC; budget influence through VP Eng but not direct purchaser",
+        "scoringRationale": "Technical champion whose endorsement makes or breaks deals — runs the POC and feels the repetitive-comment pain most personally, but doesn't hold the checkbook"
+      },
+      {
+        "rank": 3,
+        "role": "CTO / Head of Engineering",
+        "companySize": "10-25 engineers, Series A SaaS",
+        "painPoint": "We've had two incidents in six months from logic that contradicted decisions we'd already made — I can't scale my own brain across every PR and I'm still hands-on reviewing too much code",
+        "currentWorkaround": "Free tiers of CodeRabbit or Copilot, written ADRs, post-mortem docs in Notion, and personally jumping into critical PR reviews",
+        "willingnessToPay": "$5K-$10K/year ($20-30/dev/month) — sensitive to per-seat math at this stage but views incident prevention as existential; will pay if tied directly to post-mortem learnings",
+        "scoringRationale": "Strategic sponsor and often final decision-maker at Series A, but smaller team size means lower contract value and more sensitivity to free-tier alternatives"
+      },
+      {
+        "rank": 4,
+        "role": "Developer Experience / Platform Engineering Lead",
+        "companySize": "40-50 engineers, Series C SaaS",
+        "painPoint": "We're running four different AI review tools and none of them know our codebase conventions — I need to consolidate the toolchain into something that learns our context rather than spamming generic suggestions",
+        "currentWorkaround": "Stacked AI reviewers (CodeRabbit + Greptile + Copilot), custom internal GitHub Apps, curated rules files, and CI-based static analysis pipelines",
+        "willingnessToPay": "$20K-$30K/year dedicated DevEx budget line; comfortable with $30-40/dev/month for tools that consolidate spend and reduce reviewer cognitive load",
+        "scoringRationale": "Has dedicated budget and toolchain authority but only exists at the upper end of the 10-50 range, narrowing the addressable persona pool"
+      },
+      {
+        "rank": 5,
+        "role": "Director of Engineering / Engineering Manager",
+        "companySize": "20-40 engineers, Series B SaaS",
+        "painPoint": "PR cycle time is my OKR and it's getting worse — half my team's PRs sit idle over 50% of their lifespan and AI-generated code is making review queues even longer",
+        "currentWorkaround": "LinearB or Jellyfish dashboards to track cycle time, PR-size SLAs, mandated smaller PRs, and pushing teams to adopt CodeRabbit free tier",
+        "willingnessToPay": "$10K-$15K/year — influences purchase but typically routes through VP Eng for final approval; justifies spend via cycle-time metrics",
+        "scoringRationale": "Influencer rather than buyer, with productivity-metric framing that aligns well but lacks budget authority and is less likely to lead the purchase conversation"
+      }
+    ],
+    "topPersona": {
+      "rank": 1,
+      "role": "VP of Engineering",
+      "companySize": "30-50 engineers, Series B/C SaaS",
+      "painPoint": "My senior engineers are drowning in PR reviews and keep flagging the same architectural mistakes we documented in ADRs months ago — PRs sit idle for days and we're shipping slower despite Copilot making code generation faster",
+      "currentWorkaround": "Combination of CodeRabbit or Copilot Code Review for surface-level checks, mandatory ADR documentation, rotating review duty, and senior engineers manually enforcing architectural standards in comments",
+      "willingnessToPay": "$15K-$25K/year ($25-40/dev/month) — already approving $20K+/year for Copilot Business and views AI code review as additive line item with clear ROI against $237K/year in lost productivity",
+      "scoringRationale": "Controls budget, feels the velocity pain most acutely as a tracked KPI, and is the primary economic buyer at Series B/C stage where ADR/post-mortem practices are mature enough to leverage"
+    }
+  },
+  "completedAt": "2026-05-18T01:51:26.890Z"
+}

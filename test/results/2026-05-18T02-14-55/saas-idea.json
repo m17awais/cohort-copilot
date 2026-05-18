@@ -1,0 +1,166 @@
+{
+  "input": {
+    "ideaParagraph": "We're building an AI-powered code review tool that integrates directly into GitHub pull requests. Unlike existing linters, our tool understands business context — it flags not just syntax errors but logic that contradicts the team's documented architecture decisions and past incident post-mortems. It learns from each codebase and gives reviewers a prioritized list of the 3 most important concerns rather than overwhelming them with 200 lint warnings.",
+    "founderName": "Sarah Chen",
+    "targetMarket": "Engineering teams at Series A–C SaaS companies with 10–50 engineers"
+  },
+  "runId": "2026-05-18T02-14-55",
+  "errors": {},
+  "personas": {
+    "researchSummary": "The AI code review market is growing rapidly ($750M-$6.7B in 2025 depending on scope) with crowded competition (CodeRabbit, Greptile, Graphite, Copilot) but a clear unmet need: tools that ground reviews in team-specific architectural context and post-mortems while prioritizing signal over noise. Series A-C SaaS teams with 10-50 engineers spend $3K-$30K/year on review tooling and lose ~5.8 hours/dev/week to review bottlenecks, making ROI conversations easy. Buying committees typically include VP Eng (economic buyer), CTO (strategic sponsor), Staff engineers (technical champions), and increasingly DevEx leads at Series B+.",
+    "personas": [
+      {
+        "rank": 1,
+        "role": "VP of Engineering",
+        "companySize": "30-50 engineers, Series B/C SaaS",
+        "painPoint": "My senior engineers are drowning in PR reviews and keep flagging the same architectural mistakes we documented in ADRs months ago — PRs sit idle for days and we're shipping slower despite Copilot making code generation faster",
+        "currentWorkaround": "Combination of CodeRabbit or Copilot Code Review for surface-level checks, mandatory ADR documentation, rotating review duty, and senior engineers manually enforcing architectural standards in comments",
+        "willingnessToPay": "$15K-$25K/year ($25-40/dev/month) — already approving $20K+/year for Copilot Business and views AI code review as additive line item with clear ROI against $237K/year in lost productivity",
+        "scoringRationale": "Controls budget, feels the velocity pain most acutely as a tracked KPI, and is the primary economic buyer at Series B/C stage where ADR/post-mortem practices are mature enough to leverage"
+      },
+      {
+        "rank": 2,
+        "role": "Staff/Principal Engineer or Tech Lead",
+        "companySize": "20-50 engineers, Series B/C SaaS",
+        "painPoint": "I'm the human bottleneck — every PR waits on me because I'm the only one who remembers the post-mortem from the Q2 outage and why we don't do database calls in that service, and I'm leaving the same comments over and over",
+        "currentWorkaround": "Manually crafted prompts for Claude Code or Cursor agents seeded with STANDARDS.md files, custom GitHub Actions, and personally reviewing every architecturally-significant PR",
+        "willingnessToPay": "Will champion $20-40/dev/month tools internally; personally evangelizes via POC; budget influence through VP Eng but not direct purchaser",
+        "scoringRationale": "Technical champion whose endorsement makes or breaks deals — runs the POC and feels the repetitive-comment pain most personally, but doesn't hold the checkbook"
+      },
+      {
+        "rank": 3,
+        "role": "CTO / Head of Engineering",
+        "companySize": "10-25 engineers, Series A SaaS",
+        "painPoint": "We've had two incidents in six months from logic that contradicted decisions we'd already made — I can't scale my own brain across every PR and I'm still hands-on reviewing too much code",
+        "currentWorkaround": "Free tiers of CodeRabbit or Copilot, written ADRs, post-mortem docs in Notion, and personally jumping into critical PR reviews",
+        "willingnessToPay": "$5K-$10K/year ($20-30/dev/month) — sensitive to per-seat math at this stage but views incident prevention as existential; will pay if tied directly to post-mortem learnings",
+        "scoringRationale": "Strategic sponsor and often final decision-maker at Series A, but smaller team size means lower contract value and more sensitivity to free-tier alternatives"
+      },
+      {
+        "rank": 4,
+        "role": "Developer Experience / Platform Engineering Lead",
+        "companySize": "40-50 engineers, Series C SaaS",
+        "painPoint": "We're running four different AI review tools and none of them know our codebase conventions — I need to consolidate the toolchain into something that learns our context rather than spamming generic suggestions",
+        "currentWorkaround": "Stacked AI reviewers (CodeRabbit + Greptile + Copilot), custom internal GitHub Apps, curated rules files, and CI-based static analysis pipelines",
+        "willingnessToPay": "$20K-$30K/year dedicated DevEx budget line; comfortable with $30-40/dev/month for tools that consolidate spend and reduce reviewer cognitive load",
+        "scoringRationale": "Has dedicated budget and toolchain authority but only exists at the upper end of the 10-50 range, narrowing the addressable persona pool"
+      },
+      {
+        "rank": 5,
+        "role": "Director of Engineering / Engineering Manager",
+        "companySize": "20-40 engineers, Series B SaaS",
+        "painPoint": "PR cycle time is my OKR and it's getting worse — half my team's PRs sit idle over 50% of their lifespan and AI-generated code is making review queues even longer",
+        "currentWorkaround": "LinearB or Jellyfish dashboards to track cycle time, PR-size SLAs, mandated smaller PRs, and pushing teams to adopt CodeRabbit free tier",
+        "willingnessToPay": "$10K-$15K/year — influences purchase but typically routes through VP Eng for final approval; justifies spend via cycle-time metrics",
+        "scoringRationale": "Influencer rather than buyer, with productivity-metric framing that aligns well but lacks budget authority and is less likely to lead the purchase conversation"
+      }
+    ],
+    "topPersona": {
+      "rank": 1,
+      "role": "VP of Engineering",
+      "companySize": "30-50 engineers, Series B/C SaaS",
+      "painPoint": "My senior engineers are drowning in PR reviews and keep flagging the same architectural mistakes we documented in ADRs months ago — PRs sit idle for days and we're shipping slower despite Copilot making code generation faster",
+      "currentWorkaround": "Combination of CodeRabbit or Copilot Code Review for surface-level checks, mandatory ADR documentation, rotating review duty, and senior engineers manually enforcing architectural standards in comments",
+      "willingnessToPay": "$15K-$25K/year ($25-40/dev/month) — already approving $20K+/year for Copilot Business and views AI code review as additive line item with clear ROI against $237K/year in lost productivity",
+      "scoringRationale": "Controls budget, feels the velocity pain most acutely as a tracked KPI, and is the primary economic buyer at Series B/C stage where ADR/post-mortem practices are mature enough to leverage"
+    }
+  },
+  "interviewScript": {
+    "targetPersona": "VP of Engineering at a Series B/C SaaS company (30-50 engineers) responsible for shipping velocity, code quality, and engineering productivity tooling budget.",
+    "intro": "Thanks so much for taking the time today. I'm doing research on how engineering leaders at growth-stage SaaS companies are handling code review and shipping velocity, especially now that AI coding tools have changed how much code gets produced. This isn't a sales call — I'm just trying to understand how things actually work in your org today and where the friction is. Would it be okay if I asked you about some specifics from the last few months?",
+    "questions": [
+      {
+        "rank": 1,
+        "question": "Walk me through the last engineering productivity or code quality tool you purchased in the past 12 months — what was the trigger, what was the budget, and who had to sign off?",
+        "rationale": "Reveals actual purchasing behavior, budget authority, procurement process, and the specific pain that triggered a buy. If they've bought Copilot, CodeRabbit, etc., we learn the real check sizes and approval path. Vague answers = no real buying urgency.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 2,
+        "question": "What's currently in your engineering tools budget line for this year, and what have you added or cut in the last two quarters?",
+        "rationale": "Direct signal on budget headroom and where dev tools rank against other priorities. Mentions of Copilot Business, Linear, Datadog, etc. anchor what they spend per dev. Cuts reveal what didn't deliver ROI.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 3,
+        "question": "Last time a senior engineer or principal told you 'we need to buy X to fix this,' what happened — did it get purchased, and how did you decide?",
+        "rationale": "Tests whether bottoms-up engineering pull translates into real purchases, and what their evaluation criteria look like. Reveals champions, blockers, and proof points needed.",
+        "signalType": "WTP"
+      },
+      {
+        "rank": 4,
+        "question": "Tell me about the most recent production incident or near-miss where the root cause was something your team had documented before — maybe in an ADR or post-mortem — but it still got merged.",
+        "rationale": "Confirms or denies the core pain hypothesis with a specific story. If they can't recall one, the pain is theoretical. If they tell a vivid story with cost/blast-radius, pain is acute.",
+        "signalType": "pain"
+      },
+      {
+        "rank": 5,
+        "question": "Can you pull up your PR dashboard and tell me what the median and p90 time-to-merge looks like right now? How has that changed in the last 6 months?",
+        "rationale": "Forces concrete data rather than opinion. Trending worse since Copilot adoption = strong signal that AI-generated code volume is breaking review. Quantifies the problem in their own metrics.",
+        "signalType": "behavior"
+      },
+      {
+        "rank": 6,
+        "question": "Who are the two or three engineers that end up reviewing most of the architecturally sensitive PRs, and what does their week actually look like?",
+        "rationale": "Surfaces the senior-engineer-as-bottleneck pattern and quantifies hours lost. If 'Sarah reviews 40 PRs/week and barely codes,' that's the $237K productivity loss made concrete.",
+        "signalType": "behavior"
+      },
+      {
+        "rank": 7,
+        "question": "You mentioned [CodeRabbit / Copilot Review / etc.] — walk me through what happened the last time it caught or missed something important. What did your team say about it in Slack?",
+        "rationale": "Real evaluation of incumbent tools through specific incidents, not vague opinions. 'Everyone mutes the bot' is a goldmine. Reveals gaps in current solutions without leading the witness.",
+        "signalType": "alternatives"
+      },
+      {
+        "rank": 8,
+        "question": "How does your team actually use the ADRs and post-mortems you've written — when was the last time you saw someone reference one in a PR review or design doc?",
+        "rationale": "Tests whether documented architectural knowledge is actually a living artifact or write-only. If ADRs are forgotten, that's the wedge. If they're actively used, the integration story changes.",
+        "signalType": "context"
+      },
+      {
+        "rank": 9,
+        "question": "When you talk to your peer VPs of Eng at other Series B/C companies, what's the topic that keeps coming up about shipping velocity right now?",
+        "rationale": "Reveals whether this pain is industry-wide vs. idiosyncratic, and what language/framing peers use. Also surfaces alternative solutions they're discussing that we haven't heard of.",
+        "signalType": "context"
+      },
+      {
+        "rank": 10,
+        "question": "If your CTO asked you tomorrow to cut one engineering tool to save budget, which one goes first — and which one would you fight to keep?",
+        "rationale": "Reveals true value ranking of current stack. What they'd fight for tells us the bar a new tool must clear. What they'd cut tells us where dissatisfaction lives.",
+        "signalType": "alternatives"
+      }
+    ],
+    "closingPrompt": "This has been incredibly helpful — thank you. Two quick asks: First, who are two other VPs or Directors of Engineering at similar-stage companies you respect who are wrestling with this stuff? I'd love an intro. Second, would you be open to a 20-minute follow-up in a few weeks if I want to dig deeper into how your team's review process evolves?"
+  },
+  "killCriteria": {
+    "reviewDate": "45 days after landing page launch and start of customer discovery sprint — review all three signals together in a single decision meeting",
+    "signals": [
+      {
+        "metric": "Landing page waitlist conversion rate",
+        "measurement": "Unique visitors who submit the waitlist form (with valid work email at a company with 20+ engineers) divided by total unique visitors from targeted traffic sources (LinkedIn ads targeting VPE/Eng Director titles, HackerNews, dev tool newsletters). Exclude bot traffic and personal Gmail signups.",
+        "pivotThreshold": "≤3% conversion rate over 1,000+ qualified visitors — indicates the value prop (context-aware review, prioritized to top 3 concerns) is not resonating even with self-selected dev-tool readers",
+        "pressOnThreshold": "≥8% conversion rate over 1,000+ qualified visitors, with at least 40 signups from companies in the 30-50 engineer Series B/C ICP",
+        "measurementMethod": "Plausible or PostHog for traffic analytics; HubSpot or Airtable to capture waitlist form submissions enriched with Clearbit for company size/stage; manual ICP-fit tagging weekly",
+        "timeframe": "30 days of sustained paid + organic traffic to reach minimum 1,000 qualified visitors"
+      },
+      {
+        "metric": "Customer interview WTP responses",
+        "measurement": "Percentage of completed 30-min interviews with VPEs/Eng Directors at 30-50 engineer SaaS companies in which the interviewee unprompted-or-when-asked states a specific annual dollar figure or per-seat price they would pay for the described solution. 'It depends' or 'I'd need to see it' counts as a no.",
+        "pivotThreshold": "≤25% of interviewees give a specific dollar figure, OR median stated WTP falls below $10/dev/month ($6K/year for a 50-dev team) — signals the pain isn't budget-worthy at the price point the model requires",
+        "pressOnThreshold": "≥50% of interviewees state a specific number AND median stated WTP is ≥$25/dev/month, with at least 5 interviewees explicitly comparing the ROI favorably to their existing Copilot spend",
+        "measurementMethod": "Minimum 20 structured interviews logged in a shared sheet; use Mom Test-style questions (avoid hypotheticals, anchor on past spend); record WTP verbatim quotes; two-person scoring to reduce founder bias",
+        "timeframe": "45 days to complete 20+ interviews with in-ICP buyers"
+      },
+      {
+        "metric": "Time-to-first-paid-pilot",
+        "measurement": "Calendar days from first substantive conversation with a qualified buyer (VPE at 30-50 eng SaaS co) to a signed pilot agreement with payment terms (minimum $5K pilot fee or signed LOI committing to paid annual contract upon success criteria). Free pilots do not count.",
+        "pivotThreshold": "Zero signed paid pilots after 90 days of active selling to a pipeline of ≥15 qualified buyers, OR average time-to-close exceeding 120 days for the first 2 pilots — indicates either no urgency or no real budget authority despite stated WTP",
+        "pressOnThreshold": "At least 2 signed paid pilots within 60 days of first conversation, with at least one buyer who progressed from first call to signature in ≤45 days — proves the pain is acute and budget is real",
+        "measurementMethod": "CRM (HubSpot/Attio) tracking first-touch date, pilot agreement sent date, and signature date for every qualified opportunity; weekly pipeline review",
+        "timeframe": "90 days from the start of outbound sales to first 15 qualified conversations"
+      }
+    ],
+    "decisionFramework": "Treat WTP interviews as the leading indicator, landing page as the demand-volume indicator, and paid pilots as the truth signal — pilots override everything because revenue beats opinion. If 2 of 3 signals hit pivot thresholds, pivot the positioning, ICP, or pricing model before building further; if all 3 hit pivot, kill or fundamentally rethink the wedge. If pilots hit press-on but landing page lags, the idea works but the marketing message needs reworking — keep building; if landing page and interviews press-on but no pilot closes in 90 days, the pain is real but not urgent enough to be a venture-scale business."
+  },
+  "completedAt": "2026-05-18T02:16:00.316Z"
+}

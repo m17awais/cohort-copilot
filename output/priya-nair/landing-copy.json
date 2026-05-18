@@ -1,0 +1,42 @@
+{
+  "heroHeadline": "Stop Letting Shelf Waste Eat Your Margins",
+  "heroSubheadline": "Smart shelves that track every SKU in real time, auto-reorder before you stock out, and flag diversion the moment it happens. Built for independent pharmacies fighting DIR fees and razor-thin margins.",
+  "heroCtaText": "See It In Action",
+  "valueProps": [
+    {
+      "headline": "Recover $20K-$40K Per Year",
+      "body": "Weight sensors and computer vision catch slow-movers and expiring stock before they become a write-off. Most owners see payback in under 60 days on a single location.",
+      "icon": "💰"
+    },
+    {
+      "headline": "Auto-Reorders Through Your Wholesaler",
+      "body": "When a SKU hits your reorder threshold, we generate the PO and push it straight to McKesson Connect or Cardinal Order Express. Your lead tech retires the want-book for good.",
+      "icon": "📦"
+    },
+    {
+      "headline": "Catch Diversion The Day It Happens",
+      "body": "We continuously reconcile physical inventory against your PMS dispensing records and alert you to discrepancies in real time. No more eating shrinkage at year-end physical count.",
+      "icon": "🛡️"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does this integrate with PioneerRx or Rx30?",
+      "answer": "Yes. We integrate directly with PioneerRx, Rx30, and most major PMS platforms to sync dispensing records and SKU data with zero double-entry."
+    },
+    {
+      "question": "What does it actually cost?",
+      "answer": "Hardware is sold at cost as a one-time OpEx purchase, and the software is $299/month per location — roughly the price of one PMS line item, with most pharmacies seeing payback in under two months."
+    },
+    {
+      "question": "How long does installation take?",
+      "answer": "A typical 1-location pharmacy is fully installed and live in under a day. We handle shelf retrofitting, PMS integration, and staff training so you don't lose dispensing time."
+    },
+    {
+      "question": "Will this replace my annual physical inventory?",
+      "answer": "Yes. Because we maintain a continuous real-time count at the SKU level, you get an audit-ready inventory report any day of the year — including the shrinkage documentation you need for your tax credit."
+    }
+  ],
+  "finalCtaHeadline": "Turn Dead Inventory Back Into Cash Flow",
+  "finalCtaSubtext": "Book a 20-minute demo and we'll show you exactly how much waste your pharmacy can recover in the first 90 days."
+}

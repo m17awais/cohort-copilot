@@ -1,0 +1,12 @@
+{
+  "input": {
+    "ideaParagraph": "We're building an AI-powered code review tool that integrates directly into GitHub pull requests. Unlike existing linters, our tool understands business context — it flags not just syntax errors but logic that contradicts the team's documented architecture decisions and past incident post-mortems. It learns from each codebase and gives reviewers a prioritized list of the 3 most important concerns rather than overwhelming them with 200 lint warnings.",
+    "founderName": "Sarah Chen",
+    "targetMarket": "Engineering teams at Series A–C SaaS companies with 10–50 engineers"
+  },
+  "runId": "2026-05-18T01-44-48",
+  "errors": {
+    "personas": "Failed to parse personas JSON. Raw response:\nI'll research the AI code review tool market to build evidence-based personas.\nI have strong market data. Let me do one more search on the buyer side — who actually purchases these tools and pain points around incident post-mortems / architectural decisions.\nI have sufficient research. Now I'll produce the JSON output with 5 personas ranked by likelihood of being early paying customers.\n\n{\n  \"researchSummary\": \"The AI code review market is hot but crowded: narrowly defined at \nroughly $400-600 m"
+  },
+  "completedAt": "2026-05-18T01:46:13.957Z"
+}

@@ -1,0 +1,69 @@
+{
+  "input": {
+    "ideaParagraph": "We're building a two-sided marketplace that connects independent fractional CFOs with seed-stage startups that can't yet afford a full-time CFO. Fractional CFOs set their own rates and availability, and founders get matched based on their industry, stage, and specific financial challenge — whether that's fundraising prep, unit economics modeling, or cash-flow crisis management. We take a 15% platform fee on the first six months of each engagement.",
+    "founderName": "Marcus Rivera",
+    "targetMarket": "Seed and pre-Series A founders (< $3M raised) and experienced CFOs looking for flexible portfolio work"
+  },
+  "runId": "2026-05-18T01-51-26",
+  "errors": {},
+  "personas": {
+    "researchSummary": "The fractional CFO market is projected to reach $6.4B by 2028 growing at 12.4% annually, with marketplace platforms expected to handle 50% of matches by 2028 and seed-stage founders typically spending $1,500-$5,000/month for 10-20 hours of strategic finance support. Incumbents like Paro, Toptal, Burkland, and Kruze either suffer from quality variability, bundled lock-in, or stage mismatch, while free workarounds like LinkedIn intros, bookkeepers stretched into CFO-lite roles, and AI tools like Zeni and Futureproof represent the biggest competitive threat. The seed-stage slice (sub-$3M raised) is price-sensitive but has acute, time-bound needs around fundraising prep, unit economics, and cash crisis management that AI cannot fully address.",
+    "personas": [
+      {
+        "rank": 1,
+        "role": "Seed-stage technical founder/CEO preparing for Series A",
+        "companySize": "5-15 employees, pre-Series A, $1-3M raised",
+        "painPoint": "I have a Series A pitch in 3 months and my financial model is a spreadsheet I built at 2am — investors will tear it apart and I have no idea how to defend my unit economics or build a defensible forecast",
+        "currentWorkaround": "Cobbling together Carta calculators, YC templates, Finmark, free advice from their lead investor, and stretching their bookkeeper beyond their actual capability",
+        "willingnessToPay": "$3,000-$5,000/month for a 3-6 month fundraising sprint engagement, already spending $400-$900/month on bookkeeping and $500/month on modeling tools — total budget elasticity proven",
+        "scoringRationale": "Acute time-bound pain with clear ROI (a successful raise dwarfs the $18-30K engagement cost), strong investor pressure as catalyst, and the 6-month fee cap aligns perfectly with fundraising cycle length"
+      },
+      {
+        "rank": 2,
+        "role": "Experienced fractional CFO building a portfolio practice",
+        "companySize": "Solo practitioner, 3-6 client capacity, 15+ years finance experience",
+        "painPoint": "I left my VP Finance role to go independent but client acquisition is brutal — LinkedIn outbound is slow, referrals are lumpy, and I have 2 open slots burning through my runway",
+        "currentWorkaround": "LinkedIn outreach, posting on Twitter/X, asking former colleagues for intros, listing on Paro/Toptal where they take 20%+ permanently and place them with random-fit clients",
+        "willingnessToPay": "Willing to give up 15% of first 6 months ($1,350-$4,500 per match) for qualified stage-matched leads versus permanent 20-30% markup on competing platforms — strong preference for capped-fee model",
+        "scoringRationale": "Supply-side is critical for marketplace liquidity, 114K fractional CFOs on LinkedIn signals abundant supply, and the capped 15% fee is meaningfully better than Paro/Toptal's perpetual take — but they have free alternatives in their network"
+      },
+      {
+        "rank": 3,
+        "role": "Seed-stage founder in cash-flow crisis",
+        "companySize": "8-20 employees, seed-funded, 6-9 months runway remaining",
+        "painPoint": "Our burn is too high, I don't know if I should cut headcount or push for a bridge, and I need someone senior to help me triage this in the next two weeks before the board meeting",
+        "currentWorkaround": "Panic spreadsheets, calls with their lead investor, asking other founders for referrals, sometimes hiring a CFO via warm intro at premium rates without vetting",
+        "willingnessToPay": "$4,000-$8,000/month for short intensive 2-3 month engagement, willing to pay premium for speed-to-match (under 2 weeks) given existential urgency",
+        "scoringRationale": "Highest urgency persona with immediate willingness to transact, but smaller addressable volume than fundraising-prep cohort and shorter engagement length caps platform revenue"
+      },
+      {
+        "rank": 4,
+        "role": "Seed-stage non-technical founder of vertical SaaS or consumer startup",
+        "companySize": "10-25 employees, $2-3M raised, $500K-$2M ARR",
+        "painPoint": "My industry isn't standard SaaS — I'm in hardware/consumer/healthtech and the generalist firms like Kruze don't get my unit economics, but I can't justify a full-time CFO yet",
+        "currentWorkaround": "Hiring boutique firms that don't fit their stage, using a controller-level person stretched into strategic work, or relying on a board member with relevant operating experience",
+        "willingnessToPay": "$2,500-$5,000/month, comparable to Paro's $399-899/month base plus CFO hours or Zeni's $1,599+ advisory tier, looking for industry-specific match over price",
+        "scoringRationale": "Underserved by incumbents creates clear differentiation opportunity, but smaller cohort than venture SaaS and harder to aggregate industry-specific CFO supply early on"
+      },
+      {
+        "rank": 5,
+        "role": "Lead seed investor or board member sourcing CFOs for portfolio companies",
+        "companySize": "Seed VC firm with 15-40 portfolio companies",
+        "painPoint": "Three of my portcos need fractional CFO help this quarter for Series A prep and I'm tired of being the matchmaker — my personal Rolodex is tapped and the quality is inconsistent",
+        "currentWorkaround": "Personal network introductions, recommending Burkland/Kruze, sharing a spreadsheet of vetted operators across the portfolio, posting in VC Slack communities",
+        "willingnessToPay": "Doesn't pay directly but influences thousands in spend per portfolio company — high-value channel partner who could drive concentrated demand if platform earns trust",
+        "scoringRationale": "Influential catalyst persona with high deal-flow potential, but indirect buyer who won't be the first to swipe a credit card — better as a distribution channel than a primary ICP"
+      }
+    ],
+    "topPersona": {
+      "rank": 1,
+      "role": "Seed-stage technical founder/CEO preparing for Series A",
+      "companySize": "5-15 employees, pre-Series A, $1-3M raised",
+      "painPoint": "I have a Series A pitch in 3 months and my financial model is a spreadsheet I built at 2am — investors will tear it apart and I have no idea how to defend my unit economics or build a defensible forecast",
+      "currentWorkaround": "Cobbling together Carta calculators, YC templates, Finmark, free advice from their lead investor, and stretching their bookkeeper beyond their actual capability",
+      "willingnessToPay": "$3,000-$5,000/month for a 3-6 month fundraising sprint engagement, already spending $400-$900/month on bookkeeping and $500/month on modeling tools — total budget elasticity proven",
+      "scoringRationale": "Acute time-bound pain with clear ROI (a successful raise dwarfs the $18-30K engagement cost), strong investor pressure as catalyst, and the 6-month fee cap aligns perfectly with fundraising cycle length"
+    }
+  },
+  "completedAt": "2026-05-18T01:53:41.836Z"
+}

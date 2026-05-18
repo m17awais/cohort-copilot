@@ -1,0 +1,41 @@
+{
+  "runId": "2026-05-18T03-52-09",
+  "completedAt": "2026-05-18T04:00:58.972Z",
+  "steps": {
+    "personas": true,
+    "landing": true,
+    "interview": true,
+    "killcriteria": true
+  },
+  "results": [
+    {
+      "fixture": "saas-idea",
+      "runId": "2026-05-18T03-52-09",
+      "success": true,
+      "durationMs": 209513,
+      "errors": {},
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T03-52-09\\saas-idea.json"
+    },
+    {
+      "fixture": "marketplace-idea",
+      "runId": "2026-05-18T03-52-09",
+      "success": true,
+      "durationMs": 227442,
+      "errors": {},
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T03-52-09\\marketplace-idea.json"
+    },
+    {
+      "fixture": "hardware-idea",
+      "runId": "2026-05-18T03-52-09",
+      "success": false,
+      "durationMs": 92470,
+      "errors": {
+        "personas": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-06-01 at 00:00 UTC.\"},\"request_id\":\"req_011Cb9NFRQo7HhH7ahMT2kjb\"}"
+      },
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T03-52-09\\hardware-idea.json"
+    }
+  ],
+  "totalDurationMs": 529425,
+  "successCount": 2,
+  "failureCount": 1
+}

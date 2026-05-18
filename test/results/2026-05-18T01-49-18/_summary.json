@@ -1,0 +1,39 @@
+{
+  "runId": "2026-05-18T01-49-18",
+  "completedAt": "2026-05-18T01:55:58.243Z",
+  "steps": {
+    "personas": true,
+    "landing": false,
+    "interview": false,
+    "killcriteria": false
+  },
+  "results": [
+    {
+      "fixture": "saas-idea",
+      "runId": "2026-05-18T01-49-18",
+      "success": true,
+      "durationMs": 128298,
+      "errors": {},
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-49-18\\saas-idea.json"
+    },
+    {
+      "fixture": "marketplace-idea",
+      "runId": "2026-05-18T01-49-18",
+      "success": true,
+      "durationMs": 134945,
+      "errors": {},
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-49-18\\marketplace-idea.json"
+    },
+    {
+      "fixture": "hardware-idea",
+      "runId": "2026-05-18T01-49-18",
+      "success": true,
+      "durationMs": 136406,
+      "errors": {},
+      "outputPath": "C:\\Claude Projects\\Cohort Copilot\\test\\results\\2026-05-18T01-49-18\\hardware-idea.json"
+    }
+  ],
+  "totalDurationMs": 399649,
+  "successCount": 3,
+  "failureCount": 0
+}
