@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 import { Command } from "commander";
 import path from "path";
+import fs from "fs";
+import readline from "readline";
 import { readJson } from "./utils/output.js";
 import { runPipeline } from "./pipeline/index.js";
 import { estimateCost } from "./utils/claude.js";
@@ -71,6 +73,69 @@ program
 
     const slug = input.founderName.toLowerCase().replace(/[^a-z0-9]/g, "-");
     console.log(`\nDone. All outputs in: output/${slug}/`);
+  });
+
+program
+  .command("init")
+  .description("Interactively create an idea.json file in the current directory")
+  .option("--output <file>", "Output file path", "idea.json")
+  .action(async (opts: { output: string }) => {
+    const rl = readline.createInterface({
+      input: process.stdin,
+      output: process.stdout,
+    });
+
+    const ask = (question: string): Promise<string> =>
+      new Promise((resolve) => {
+        rl.question(question, (answer) => resolve(answer.trim()));
+      });
+
+    console.log("\ncohort-copilot init — create your idea.json\n");
+    console.log("Answer 3 questions. Then run: npx tsx src/index.ts run idea.json\n");
+
+    const founderName = await ask("Founder name: ");
+    const targetMarket = await ask("Target market (who buys this): ");
+
+    console.log(
+      '\nIdea paragraph — describe the product, the problem, and who it\'s for (1–3 sentences).\nPress Enter twice when done.\n'
+    );
+
+    // Collect multi-line idea paragraph (two consecutive newlines = done)
+    let ideaParagraph = "";
+    let lastWasEmpty = false;
+    await new Promise<void>((resolve) => {
+      rl.on("line", (line) => {
+        if (line === "" && lastWasEmpty) {
+          resolve();
+        } else if (line === "" && ideaParagraph.length > 0) {
+          lastWasEmpty = true;
+          ideaParagraph += " ";
+        } else {
+          lastWasEmpty = false;
+          ideaParagraph += (ideaParagraph ? " " : "") + line;
+        }
+      });
+    });
+
+    rl.close();
+
+    ideaParagraph = ideaParagraph.trim();
+
+    if (!founderName || !targetMarket || !ideaParagraph) {
+      console.error("\nAll three fields are required. Run `cohort-copilot init` again.");
+      process.exit(1);
+    }
+
+    const input: IdeaInput = { ideaParagraph, founderName, targetMarket };
+    const outputPath = path.isAbsolute(opts.output)
+      ? opts.output
+      : path.join(process.cwd(), opts.output);
+
+    fs.writeFileSync(outputPath, JSON.stringify(input, null, 2) + "\n", "utf-8");
+
+    console.log(`\nWritten to: ${outputPath}`);
+    console.log(`\nNext step:`);
+    console.log(`  npx tsx src/index.ts run ${opts.output}\n`);
   });
 
 program.parse();

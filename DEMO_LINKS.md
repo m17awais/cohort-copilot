@@ -13,13 +13,13 @@
 
 | Item | URL | Status |
 |------|-----|--------|
-| Demo walkthrough page | https://cohort-copilot-demo-walkthrough.vercel.app | PENDING Phase 3 |
+| Demo walkthrough page | https://cohort-copilot-demo-walkthrough.vercel.app | LIVE |
 
 ## Portfolio
 
 | Item | URL | Status |
 |------|-----|--------|
-| Awais portfolio | https://awais-portfolio.vercel.app | PENDING Phase 7 |
+| Awais portfolio | https://awais-portfolio-eta.vercel.app | LIVE (name collision on vercel — aliased as -eta) |
 
 ## GitHub Repository
 

@@ -39,7 +39,7 @@
 | Phase | Status | Notes |
 |-------|--------|-------|
 | P1 — Deploy landing pages | PENDING | |
-| P2 — GitHub + README | PENDING | |
+| P2 — GitHub + README | PARTIAL | README updated, LICENSE added, committed. GitHub push BLOCKED (gh not authenticated — see B1) |
 | P3 — Demo HTML | PENDING | |
 | P4 — Genesis research | PENDING | |
 | P5 — Outreach package | PENDING | |
@@ -51,7 +51,9 @@
 
 ## BLOCKED (append as discovered)
 
-*(none yet)*
+| # | Phase | Error | Manual step |
+|---|-------|-------|-------------|
+| B1 | P2 | `gh auth status` returns "You are not logged into any GitHub hosts" — `gh auth login` was not completed (no hosts.yml in %LOCALAPPDATA%\GitHub CLI\). gh.exe is at `C:\Program Files\GitHub CLI\gh.exe`. | Run `& "C:\Program Files\GitHub CLI\gh.exe" auth login` in a terminal window, complete the browser OAuth, then run `& "C:\Program Files\GitHub CLI\gh.exe" repo create cohort-copilot --public --push --source "C:\Claude Projects\Cohort Copilot"` |
 
 ---
 
