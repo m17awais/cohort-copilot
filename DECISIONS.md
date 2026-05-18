@@ -39,7 +39,7 @@
 |---|-------|-------|-------------|
 | B1 | P1 | `ANTHROPIC_API_KEY` hit monthly usage cap — `You will regain access on 2026-06-01` | All previous run outputs verified present (12/12 files, all non-empty). No re-run needed for demo. When limit resets, re-run `npm run eval` to refresh. |
 | B2 | P3 | Vercel CLI requires browser OAuth — cannot complete interactive login from tool shell | Run `vercel --prod --yes` from your terminal in `output/priya-nair/landing/` after `npm i -g vercel && vercel login`. Then paste the URL into DEMO_LINKS.md |
-| B3 | P4 | `gh` auth requires browser OAuth — same constraint | Run `gh auth login` from your terminal, then `gh repo create cohort-copilot --public --push` from the project root |
+| B3 | P4 | `gh` auth requires browser OAuth — same constraint | `gh` v2.92.0 is now **installed** via winget. Run `gh auth login` from your terminal (opens browser), then `gh repo create cohort-copilot --public --push` from the project root |
 | B4 | P5 | Genesis fixture pipeline requires API calls — API capped until 2026-06-01 | Fixture JSON created at `test/fixtures/genesis-founder.json`; hand-crafted output written to `output/keegan-power/` so demo still works; re-run `npm run eval -- --steps=personas,landing,interview,killcriteria` after June 1 to replace with live AI output |
 
 ---

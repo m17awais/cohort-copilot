@@ -36,9 +36,13 @@ vercel --prod --yes --name cohort-copilot-demo-aquaculture
 ```
 
 ### Create GitHub repo
+`gh` v2.92.0 is already installed (winget install ran successfully this session).
 ```powershell
-# From project root
+# From your terminal (opens browser for OAuth):
 gh auth login
-gh repo create cohort-copilot --public --description "CLI tool: idea JSON → ICP personas + landing page + interview script + kill criteria in 90 seconds" --push
+# Then from the project root:
+cd "C:\Claude Projects\Cohort Copilot"
+gh repo create cohort-copilot --public --description "CLI tool: idea JSON -> ICP personas + landing page + interview script + kill criteria in 90 seconds" --push --source .
 # Paste the URL back into this file
+# Then update README.md: replace YOUR_GITHUB_USERNAME with your real username
 ```
